@@ -1,6 +1,6 @@
 {
-  "total": 302563,
-  "date": "2026-12-19",
+  "total": 302664,
+  "date": "2026-12-20",
   "list": [
     {
       "rank": 1,
@@ -11,7 +11,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/905434?s=256&v=4",
       "createdAt": "2011-07-10T01:07:17Z",
-      "followers": 88240,
+      "followers": 88244,
       "following": 0,
       "repositories": 82,
       "organizations": 0
@@ -25,9 +25,9 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/470058?s=256&u=dbf6227607a526980eda6d438a9b8126ac04974b&v=4",
       "createdAt": "2010-11-06T12:21:35Z",
-      "followers": 38739,
+      "followers": 38738,
       "following": 1,
-      "repositories": 124,
+      "repositories": 123,
       "organizations": 0
     },
     {
@@ -39,7 +39,7 @@
       "company": "AI + 编程学习公众号【程序员鱼皮】",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26037703?s=256&u=2e10561c66c1cd1b33119a5ba72881088d5bcc60&v=4",
       "createdAt": "2017-02-26T08:44:22Z",
-      "followers": 25234,
+      "followers": 25239,
       "following": 26,
       "repositories": 147,
       "organizations": 0
@@ -67,7 +67,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4027957?s=256&u=e630bf304844ff741944cfd50ae7420c229f47b1&v=4",
       "createdAt": "2013-04-01T15:34:44Z",
-      "followers": 22859,
+      "followers": 22861,
       "following": 0,
       "repositories": 5,
       "organizations": 0
@@ -81,7 +81,7 @@
       "company": "ejoy.com",
       "avatarUrl": "https://avatars.githubusercontent.com/u/729648?s=256&v=4",
       "createdAt": "2011-04-14T15:57:13Z",
-      "followers": 21716,
+      "followers": 21717,
       "following": 2,
       "repositories": 142,
       "organizations": 0
@@ -109,7 +109,7 @@
       "company": "ex-@Thoughtworks ex-@qoderai",
       "avatarUrl": "https://avatars.githubusercontent.com/u/472311?s=256&u=3d7d46bf34e32449b1439178ae7652cf06d130f1&v=4",
       "createdAt": "2010-11-08T11:46:51Z",
-      "followers": 20870,
+      "followers": 20868,
       "following": 7,
       "repositories": 534,
       "organizations": 9
@@ -123,7 +123,7 @@
       "company": "@Kubeflow @CNCF",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10825609?s=256&u=03334ecb4f5215e795ed600b655acd597945d4f9&v=4",
       "createdAt": "2015-02-03T07:01:48Z",
-      "followers": 17518,
+      "followers": 17519,
       "following": 353,
       "repositories": 84,
       "organizations": 12
@@ -165,8 +165,8 @@
       "company": "Tesla",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26924670?s=256&u=62567010bad702e42b9614b3ebedf27b4e86ad13&v=4",
       "createdAt": "2017-04-05T11:02:37Z",
-      "followers": 16730,
-      "following": 14354,
+      "followers": 16742,
+      "following": 14413,
       "repositories": 24,
       "organizations": 0
     },
@@ -179,7 +179,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/779050?s=256&u=e37c3da8303cacfe33018c7d9f41f5f1cab12ed2&v=4",
       "createdAt": "2011-05-10T12:43:24Z",
-      "followers": 16101,
+      "followers": 16103,
       "following": 248,
       "repositories": 81,
       "organizations": 2
@@ -221,7 +221,7 @@
       "company": "jimengIO",
       "avatarUrl": "https://avatars.githubusercontent.com/u/233907?s=256&v=4",
       "createdAt": "2010-03-31T06:07:58Z",
-      "followers": 15123,
+      "followers": 15122,
       "following": 17,
       "repositories": 89,
       "organizations": 5
@@ -235,7 +235,7 @@
       "company": "@QoderAI",
       "avatarUrl": "https://avatars.githubusercontent.com/u/35128?s=256&u=8fbc1a12d0728494fb0b0620b1fb4a2d04b27493&v=4",
       "createdAt": "2008-11-18T05:04:27Z",
-      "followers": 14921,
+      "followers": 14932,
       "following": 75,
       "repositories": 319,
       "organizations": 9
@@ -249,7 +249,7 @@
       "company": "@ByteDance",
       "avatarUrl": "https://avatars.githubusercontent.com/u/36260787?s=256&u=70a8c2cbcaeb2f7dbcf84c1c40eea8c87a6d9bc3&v=4",
       "createdAt": "2018-02-08T09:03:31Z",
-      "followers": 14726,
+      "followers": 14727,
       "following": 5,
       "repositories": 3,
       "organizations": 0
@@ -277,9 +277,9 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/39115651?s=256&u=b10a4460e12d20ce3d7c24909949da5e15827607&v=4",
       "createdAt": "2018-05-09T07:07:42Z",
-      "followers": 14547,
+      "followers": 14546,
       "following": 67,
-      "repositories": 261,
+      "repositories": 263,
       "organizations": 2
     },
     {
@@ -291,7 +291,7 @@
       "company": "公众号：HelloGitHub",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8255800?s=256&u=2024c0f3979fd65c8aab945856eae0852f1186f6&v=4",
       "createdAt": "2014-07-24T10:16:33Z",
-      "followers": 14375,
+      "followers": 14387,
       "following": 186,
       "repositories": 172,
       "organizations": 1
@@ -305,9 +305,9 @@
       "company": "Umida Inc.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8784712?s=256&u=c9a8fee657b629ea1b9a09df4c958f0ed8fac9b1&v=4",
       "createdAt": "2014-09-15T22:08:21Z",
-      "followers": 14193,
+      "followers": 14200,
       "following": 25,
-      "repositories": 910,
+      "repositories": 911,
       "organizations": 2
     },
     {
@@ -319,7 +319,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/127714341?s=256&u=69d5e04d1e8f4c645ba9ed48f4f6da156919390e&v=4",
       "createdAt": "2023-03-13T04:44:42Z",
-      "followers": 13973,
+      "followers": 13989,
       "following": 0,
       "repositories": 101,
       "organizations": 0
@@ -361,7 +361,7 @@
       "company": "ByteDance",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8121621?s=256&u=4789e0163407a88c30a80b2fda7ed87d403370ef&v=4",
       "createdAt": "2014-07-10T06:45:26Z",
-      "followers": 13390,
+      "followers": 13389,
       "following": 85,
       "repositories": 75,
       "organizations": 2
@@ -445,7 +445,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/1206493?s=256&u=14e88bb74a6088c623eb014da9dabb36d6723584&v=4",
       "createdAt": "2011-11-19T14:26:08Z",
-      "followers": 11985,
+      "followers": 12000,
       "following": 993,
       "repositories": 655,
       "organizations": 1
@@ -459,7 +459,7 @@
       "company": "Taobao FED",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11458263?s=256&u=8abd594f236f381da9cbe70bade832663ecb4bd0&v=4",
       "createdAt": "2015-03-13T11:08:31Z",
-      "followers": 11518,
+      "followers": 11519,
       "following": 2,
       "repositories": 38,
       "organizations": 1
@@ -487,7 +487,7 @@
       "company": "巧子科技、皓鹿科技",
       "avatarUrl": "https://avatars.githubusercontent.com/u/536297?s=256&v=4",
       "createdAt": "2010-12-25T15:03:59Z",
-      "followers": 11280,
+      "followers": 11281,
       "following": 77,
       "repositories": 187,
       "organizations": 2
@@ -501,7 +501,7 @@
       "company": "Tencent",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1195774?s=256&u=2bbf14929446673df268224afa5fb31a1a5b3758&v=4",
       "createdAt": "2011-11-15T06:34:33Z",
-      "followers": 10774,
+      "followers": 10775,
       "following": 32,
       "repositories": 32,
       "organizations": 0
@@ -515,7 +515,7 @@
       "company": "Peking University",
       "avatarUrl": "https://avatars.githubusercontent.com/u/60659728?s=256&u=6d9732dc87e3cf8d6952b25499519c2c3f289680&v=4",
       "createdAt": "2020-02-04T14:49:18Z",
-      "followers": 10504,
+      "followers": 10505,
       "following": 23,
       "repositories": 86,
       "organizations": 0
@@ -529,7 +529,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/153183?s=256&v=4",
       "createdAt": "2009-11-14T10:24:24Z",
-      "followers": 10484,
+      "followers": 10485,
       "following": 19,
       "repositories": 50,
       "organizations": 0
@@ -557,7 +557,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/3817366?s=256&u=e01587f5e967b5b3a04fde644d3aa404c2f6df61&v=4",
       "createdAt": "2013-03-09T14:00:41Z",
-      "followers": 9866,
+      "followers": 9867,
       "following": 0,
       "repositories": 16,
       "organizations": 0
@@ -571,7 +571,7 @@
       "company": "Northeastern University",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16872370?s=256&u=ab7b3cc8c6d97e9eb02da3bb577c1305930e8ca9&v=4",
       "createdAt": "2016-01-25T03:38:06Z",
-      "followers": 9850,
+      "followers": 9851,
       "following": 29,
       "repositories": 24,
       "organizations": 0
@@ -585,7 +585,7 @@
       "company": "zoom.us",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5359011?s=256&u=3775312a47fbdf87c61fd96b541312e33233de07&v=4",
       "createdAt": "2013-09-01T16:07:36Z",
-      "followers": 9673,
+      "followers": 9674,
       "following": 56,
       "repositories": 79,
       "organizations": 2
@@ -599,7 +599,7 @@
       "company": "ʕ•̫͡•ʔ-̫͡-ʕ•͓͡•ʔ-̫͡-ʔ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1680273?s=256&u=4471b74deb9973096418a93960c664c5ea3bd159&v=4",
       "createdAt": "2012-04-26T00:30:25Z",
-      "followers": 9579,
+      "followers": 9583,
       "following": 134,
       "repositories": 269,
       "organizations": 7
@@ -627,7 +627,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/726566?s=256&v=4",
       "createdAt": "2011-04-13T08:25:30Z",
-      "followers": 9259,
+      "followers": 9260,
       "following": 30,
       "repositories": 59,
       "organizations": 3
@@ -641,7 +641,7 @@
       "company": "ex:bytedance, alibaba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3118295?s=256&u=67261bebcad7ffcf24f2d84ff730397a9d5f61bf&v=4",
       "createdAt": "2012-12-24T23:28:15Z",
-      "followers": 9205,
+      "followers": 9207,
       "following": 1097,
       "repositories": 969,
       "organizations": 6
@@ -669,7 +669,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/15308811?s=256&u=e28ce46461e497b635691637db08b2742d8ac84a&v=4",
       "createdAt": "2015-10-25T10:55:50Z",
-      "followers": 8873,
+      "followers": 8872,
       "following": 11,
       "repositories": 92,
       "organizations": 0
@@ -711,7 +711,7 @@
       "company": "Databricks 🧱",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4198311?s=256&u=2ac9e680a85102d008181a2526d5ae10f188ed19&v=4",
       "createdAt": "2013-04-19T05:40:46Z",
-      "followers": 8564,
+      "followers": 8567,
       "following": 787,
       "repositories": 253,
       "organizations": 11
@@ -725,7 +725,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/8554143?s=256&u=c322501aeb96b3f90f504512d501830b70894eae&v=4",
       "createdAt": "2014-08-26T08:00:59Z",
-      "followers": 8419,
+      "followers": 8420,
       "following": 154,
       "repositories": 70,
       "organizations": 4
@@ -739,7 +739,7 @@
       "company": "Shenzhen BIQU Technology Co. ,Ltd.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/38851044?s=256&u=dbfcdc2252d600702d1060161f0ce6111e8e748b&v=4",
       "createdAt": "2018-04-30T06:58:05Z",
-      "followers": 8404,
+      "followers": 8406,
       "following": 4,
       "repositories": 195,
       "organizations": 0
@@ -767,7 +767,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4454687?s=256&u=2e2c8ca250ce6f482efe34d4e6dddb067ea573bd&v=4",
       "createdAt": "2013-05-17T07:07:56Z",
-      "followers": 7998,
+      "followers": 7997,
       "following": 25,
       "repositories": 68,
       "organizations": 1
@@ -781,9 +781,9 @@
       "company": "[ByteDance, Meta, ...China]",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5563315?s=256&u=e1bb49130ad8c41bedc0c239bbc325245ea6c38f&v=4",
       "createdAt": "2013-09-28T09:18:44Z",
-      "followers": 7911,
+      "followers": 7912,
       "following": 124,
-      "repositories": 130,
+      "repositories": 131,
       "organizations": 4
     },
     {
@@ -795,7 +795,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/2057443?s=256&u=cfa90bc9ee80db69930dbbd6a16fe5eae4b607d6&v=4",
       "createdAt": "2012-07-28T17:36:13Z",
-      "followers": 7639,
+      "followers": 7638,
       "following": 81,
       "repositories": 35,
       "organizations": 0
@@ -809,7 +809,7 @@
       "company": "CVer",
       "avatarUrl": "https://avatars.githubusercontent.com/u/22436957?s=256&u=96a326f8d9c37e32abbc78f5dc872d3898a65f23&v=4",
       "createdAt": "2016-09-26T01:28:32Z",
-      "followers": 7566,
+      "followers": 7567,
       "following": 536,
       "repositories": 255,
       "organizations": 0
@@ -823,7 +823,7 @@
       "company": "https://afx-team.github.io",
       "avatarUrl": "https://avatars.githubusercontent.com/u/507615?s=256&u=63a8ef8e8876c4c1fad07a7737684f5281fedaaa&v=4",
       "createdAt": "2010-12-03T06:35:28Z",
-      "followers": 7386,
+      "followers": 7388,
       "following": 462,
       "repositories": 293,
       "organizations": 7
@@ -851,9 +851,9 @@
       "company": "找工作中",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1905176?s=256&u=2115464314163925a3f9fe9af105c501aac5c648&v=4",
       "createdAt": "2012-06-29T07:34:57Z",
-      "followers": 7339,
+      "followers": 7340,
       "following": 122,
-      "repositories": 357,
+      "repositories": 356,
       "organizations": 2
     },
     {
@@ -921,7 +921,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/2725159?s=256&u=4aaada4a9270616517c7b5d6c18487e41f243688&v=4",
       "createdAt": "2012-11-05T08:43:05Z",
-      "followers": 6820,
+      "followers": 6821,
       "following": 107,
       "repositories": 41,
       "organizations": 0
@@ -935,7 +935,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/7086966?s=256&u=ac53cc01d8798356e5702e8291cb7ddb838ee823&v=4",
       "createdAt": "2014-03-27T23:45:49Z",
-      "followers": 6730,
+      "followers": 6731,
       "following": 360,
       "repositories": 196,
       "organizations": 0
@@ -963,7 +963,7 @@
       "company": "@deepseek-ai ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/53024?s=256&v=4",
       "createdAt": "2009-02-09T14:50:20Z",
-      "followers": 6401,
+      "followers": 6410,
       "following": 180,
       "repositories": 68,
       "organizations": 0
@@ -977,7 +977,7 @@
       "company": "China",
       "avatarUrl": "https://avatars.githubusercontent.com/u/22536595?s=256&u=555634024a757e512dd02631977788a2018f0932&v=4",
       "createdAt": "2016-09-30T04:26:26Z",
-      "followers": 6358,
+      "followers": 6359,
       "following": 0,
       "repositories": 81,
       "organizations": 0
@@ -991,7 +991,7 @@
       "company": "DeepSeek AI",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33708987?s=256&u=a46652ded8cf68e5570735b1f3fd150ab490a32a&v=4",
       "createdAt": "2017-11-16T03:10:07Z",
-      "followers": 5955,
+      "followers": 5958,
       "following": 24,
       "repositories": 16,
       "organizations": 1
@@ -1005,28 +1005,14 @@
       "company": "大众点评",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10633817?s=256&u=89329d69ca512f24ce0ee669bf679e30c9503243&v=4",
       "createdAt": "2015-01-21T15:49:51Z",
-      "followers": 5947,
+      "followers": 5948,
       "following": 2,
       "repositories": 13,
       "organizations": 0
     },
     {
       "rank": 73,
-      "change": 0,
-      "login": "guolindev",
-      "name": "Lin Guo",
-      "location": "Suzhou, China",
-      "company": "Microsoft",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20859208?s=256&u=8bcafa30488f05e7d39917eb01ba85bfac81a638&v=4",
-      "createdAt": "2016-08-05T12:19:35Z",
-      "followers": 5939,
-      "following": 1,
-      "repositories": 17,
-      "organizations": 1
-    },
-    {
-      "rank": 74,
-      "change": 0,
+      "change": -1,
       "login": "fenixsoft",
       "name": "IcyFenix",
       "location": "China, Shenzhen ⇄ Zhuhai",
@@ -1039,6 +1025,20 @@
       "organizations": 0
     },
     {
+      "rank": 74,
+      "change": 1,
+      "login": "guolindev",
+      "name": "Lin Guo",
+      "location": "Suzhou, China",
+      "company": "Microsoft",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20859208?s=256&u=8bcafa30488f05e7d39917eb01ba85bfac81a638&v=4",
+      "createdAt": "2016-08-05T12:19:35Z",
+      "followers": 5938,
+      "following": 1,
+      "repositories": 17,
+      "organizations": 1
+    },
+    {
       "rank": 75,
       "change": 0,
       "login": "qiwsir",
@@ -1047,7 +1047,7 @@
       "company": "老齐",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3646955?s=256&u=7cc476f50b584eed7f54fefc82fa90e3ee389724&v=4",
       "createdAt": "2013-02-20T11:44:27Z",
-      "followers": 5848,
+      "followers": 5850,
       "following": 26,
       "repositories": 310,
       "organizations": 0
@@ -1061,7 +1061,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/7604295?s=256&u=f7c06972e1f9eeb6085d367ad1376621c2d5402d&v=4",
       "createdAt": "2014-05-16T15:33:41Z",
-      "followers": 5725,
+      "followers": 5726,
       "following": 0,
       "repositories": 85,
       "organizations": 0
@@ -1075,7 +1075,7 @@
       "company": "@apache",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15684156?s=256&u=17a8f50fac42502be372dcb03641ccf4e24ffd34&v=4",
       "createdAt": "2015-11-06T06:34:33Z",
-      "followers": 5704,
+      "followers": 5705,
       "following": 89,
       "repositories": 163,
       "organizations": 6
@@ -1117,7 +1117,7 @@
       "company": "Home",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16968934?s=256&u=c98e4b11a628e0d18b7774d62dd5c5da9b9dedd3&v=4",
       "createdAt": "2016-01-30T04:35:13Z",
-      "followers": 5421,
+      "followers": 5423,
       "following": 72,
       "repositories": 66,
       "organizations": 0
@@ -1131,7 +1131,7 @@
       "company": "Leader at Metarhia; Lecturer at KPI",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4405297?s=256&u=cda6702c4ff8d6f57d0e7c94966f4ee46753edd7&v=4",
       "createdAt": "2013-05-11T17:50:14Z",
-      "followers": 5400,
+      "followers": 5401,
       "following": 200,
       "repositories": 237,
       "organizations": 7
@@ -1145,7 +1145,7 @@
       "company": "@zerocracy",
       "avatarUrl": "https://avatars.githubusercontent.com/u/526301?s=256&u=0e496f56d7e1c7798e77a1f59a6f54b94cc38d69&v=4",
       "createdAt": "2010-12-16T20:09:39Z",
-      "followers": 5351,
+      "followers": 5349,
       "following": 2,
       "repositories": 245,
       "organizations": 9
@@ -1159,7 +1159,7 @@
       "company": "@microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6158206?s=256&v=4",
       "createdAt": "2013-12-11T05:42:20Z",
-      "followers": 5344,
+      "followers": 5345,
       "following": 33,
       "repositories": 68,
       "organizations": 0
@@ -1187,7 +1187,7 @@
       "company": "Microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/14146560?s=256&u=6da14d6bbda433a40e2d664980d6b112ee06ffc8&v=4",
       "createdAt": "2015-09-06T07:30:47Z",
-      "followers": 5256,
+      "followers": 5254,
       "following": 127,
       "repositories": 32,
       "organizations": 4
@@ -1229,7 +1229,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/8615343?s=256&u=327152a798c877f098eaa24ec15448e9e21df323&v=4",
       "createdAt": "2014-09-01T13:16:58Z",
-      "followers": 5204,
+      "followers": 5203,
       "following": 29,
       "repositories": 36,
       "organizations": 0
@@ -1243,7 +1243,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/536854?s=256&u=f18c5d519577b2572beaa25563747d42da0eb700&v=4",
       "createdAt": "2010-12-26T11:34:35Z",
-      "followers": 5186,
+      "followers": 5187,
       "following": 0,
       "repositories": 53,
       "organizations": 2
@@ -1285,7 +1285,7 @@
       "company": "haha",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3785409?s=256&u=4be39965811b26feb9f46cf22c55a7e8d1c62f9d&v=4",
       "createdAt": "2013-03-06T09:15:50Z",
-      "followers": 5120,
+      "followers": 5121,
       "following": 476,
       "repositories": 331,
       "organizations": 9
@@ -1313,7 +1313,7 @@
       "company": "Ant Group",
       "avatarUrl": "https://avatars.githubusercontent.com/u/9136322?s=256&u=7a65bc45ac94d65f4d1508969f7a097e0e0a5e24&v=4",
       "createdAt": "2014-10-10T14:28:18Z",
-      "followers": 4931,
+      "followers": 4934,
       "following": 50,
       "repositories": 28,
       "organizations": 0
@@ -1327,7 +1327,7 @@
       "company": "USTC, BUPT",
       "avatarUrl": "https://avatars.githubusercontent.com/u/110395318?s=256&u=5fe6ff285b2612fc23cc25c36ac30cd899b40681&v=4",
       "createdAt": "2022-08-01T11:43:11Z",
-      "followers": 4929,
+      "followers": 4931,
       "following": 4,
       "repositories": 12,
       "organizations": 0
@@ -1341,7 +1341,7 @@
       "company": "@eggjs ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/227713?s=256&u=69addeee6ed98c94b459d0d0f3f896b808571757&v=4",
       "createdAt": "2010-03-22T07:29:16Z",
-      "followers": 4923,
+      "followers": 4922,
       "following": 109,
       "repositories": 147,
       "organizations": 13
@@ -1383,7 +1383,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/841551?s=256&u=7d84eb2523aeffc270c7cfe60d9abd4ab8c49376&v=4",
       "createdAt": "2011-06-10T06:27:17Z",
-      "followers": 4753,
+      "followers": 4755,
       "following": 28,
       "repositories": 118,
       "organizations": 0
@@ -1397,7 +1397,7 @@
       "company": "Ant Group",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2698003?s=256&u=885b7ad8d20a93a9cf5f6f0449547aeb66194f17&v=4",
       "createdAt": "2012-11-01T10:23:20Z",
-      "followers": 4705,
+      "followers": 4704,
       "following": 84,
       "repositories": 95,
       "organizations": 3
@@ -1411,7 +1411,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/159840?s=256&v=4",
       "createdAt": "2009-11-30T11:33:44Z",
-      "followers": 4694,
+      "followers": 4695,
       "following": 42,
       "repositories": 211,
       "organizations": 4
@@ -1483,7 +1483,7 @@
       "createdAt": "2014-06-11T05:51:21Z",
       "followers": 4447,
       "following": 88,
-      "repositories": 124,
+      "repositories": 126,
       "organizations": 7
     },
     {
@@ -1523,7 +1523,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/985607?s=256&v=4",
       "createdAt": "2011-08-17T08:43:05Z",
-      "followers": 4385,
+      "followers": 4384,
       "following": 92,
       "repositories": 139,
       "organizations": 23
@@ -1579,7 +1579,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/59477474?s=256&u=16f38c14b69580f87f4717b71c0e5e85e9559cb1&v=4",
       "createdAt": "2020-01-03T13:39:40Z",
-      "followers": 4247,
+      "followers": 4248,
       "following": 2,
       "repositories": 24,
       "organizations": 0
@@ -1593,7 +1593,7 @@
       "company": "Tencent",
       "avatarUrl": "https://avatars.githubusercontent.com/u/17445847?s=256&u=dc0cf716873f6809f46f105917500699ae1aafd3&v=4",
       "createdAt": "2016-02-24T05:43:03Z",
-      "followers": 4183,
+      "followers": 4184,
       "following": 28,
       "repositories": 85,
       "organizations": 2
@@ -1635,28 +1635,14 @@
       "company": "@dynamia-ai",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3328185?s=256&u=40c4ef68c696d4d1e78ecb94f580d72ab684cf57&v=4",
       "createdAt": "2013-01-21T11:21:31Z",
-      "followers": 4162,
+      "followers": 4163,
       "following": 14,
       "repositories": 59,
       "organizations": 11
     },
     {
       "rank": 118,
-      "change": 0,
-      "login": "wenshao",
-      "name": "Shaojin Wen",
-      "location": "Hangzhou, Zhejiang, China",
-      "company": "Alibaba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1166785?s=256&u=7c3281648b20f7a450b6f45d7904879c01dfff50&v=4",
-      "createdAt": "2011-11-02T08:01:20Z",
-      "followers": 4154,
-      "following": 53,
-      "repositories": 152,
-      "organizations": 2
-    },
-    {
-      "rank": 119,
-      "change": 0,
+      "change": -1,
       "login": "jmzeng1314",
       "name": "jimmy_zeng",
       "location": "Shanghai-China",
@@ -1667,6 +1653,20 @@
       "following": 85,
       "repositories": 68,
       "organizations": 1
+    },
+    {
+      "rank": 119,
+      "change": 1,
+      "login": "wenshao",
+      "name": "Shaojin Wen",
+      "location": "Hangzhou, Zhejiang, China",
+      "company": "Alibaba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1166785?s=256&u=7c3281648b20f7a450b6f45d7904879c01dfff50&v=4",
+      "createdAt": "2011-11-02T08:01:20Z",
+      "followers": 4153,
+      "following": 53,
+      "repositories": 152,
+      "organizations": 2
     },
     {
       "rank": 120,
@@ -1719,7 +1719,7 @@
       "company": "Tide",
       "avatarUrl": "https://avatars.githubusercontent.com/u/46297163?s=256&u=72fa2bd48fddd9f578123639cd01f9dcf27ef04b&v=4",
       "createdAt": "2019-01-01T13:05:08Z",
-      "followers": 3910,
+      "followers": 3911,
       "following": 25,
       "repositories": 21,
       "organizations": 1
@@ -1761,7 +1761,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/219689?s=256&u=9c4829060b602cc684109440c0614b3a756afd13&v=4",
       "createdAt": "2010-03-10T08:54:33Z",
-      "followers": 3859,
+      "followers": 3858,
       "following": 762,
       "repositories": 44,
       "organizations": 1
@@ -1775,7 +1775,7 @@
       "company": "Alibaba Inc.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3739368?s=256&u=6bf540a5b5715a81e1ada01ae0cc993b3d1a92fe&v=4",
       "createdAt": "2013-03-01T15:08:39Z",
-      "followers": 3822,
+      "followers": 3821,
       "following": 93,
       "repositories": 17,
       "organizations": 3
@@ -1789,7 +1789,7 @@
       "company": "coupang",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200876?s=256&v=4",
       "createdAt": "2010-02-10T08:01:28Z",
-      "followers": 3815,
+      "followers": 3814,
       "following": 97,
       "repositories": 91,
       "organizations": 10
@@ -1803,7 +1803,7 @@
       "company": "ByteDance",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1351884?s=256&u=f5f4a60c74cdaa93a60531b5ecca17b11419cfe2&v=4",
       "createdAt": "2012-01-19T07:28:25Z",
-      "followers": 3783,
+      "followers": 3784,
       "following": 197,
       "repositories": 125,
       "organizations": 1
@@ -1817,7 +1817,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/20924010?s=256&u=9a6c2efdffbc5a8d55e144edb49146d08a128420&v=4",
       "createdAt": "2016-08-09T09:03:47Z",
-      "followers": 3755,
+      "followers": 3756,
       "following": 131,
       "repositories": 119,
       "organizations": 3
@@ -1825,6 +1825,20 @@
     {
       "rank": 131,
       "change": -1,
+      "login": "casatwy",
+      "name": "Casa Taloyum",
+      "location": "shanghai, china",
+      "company": "Free Lance",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1005781?s=256&u=9c4c8b659e65b653cf000e219bf5c9378a1b39c7&v=4",
+      "createdAt": "2011-08-26T04:57:48Z",
+      "followers": 3739,
+      "following": 127,
+      "repositories": 37,
+      "organizations": 0
+    },
+    {
+      "rank": 132,
+      "change": 1,
       "login": "candycat1992",
       "name": "Feng Lele",
       "location": "Shanghai, China",
@@ -1837,20 +1851,6 @@
       "organizations": 0
     },
     {
-      "rank": 132,
-      "change": 1,
-      "login": "casatwy",
-      "name": "Casa Taloyum",
-      "location": "shanghai, china",
-      "company": "Free Lance",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1005781?s=256&u=9c4c8b659e65b653cf000e219bf5c9378a1b39c7&v=4",
-      "createdAt": "2011-08-26T04:57:48Z",
-      "followers": 3738,
-      "following": 127,
-      "repositories": 37,
-      "organizations": 0
-    },
-    {
       "rank": 133,
       "change": 0,
       "login": "ymcui",
@@ -1859,7 +1859,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/16095339?s=256&u=c186302fbab5af7620737e166766710312eb5594&v=4",
       "createdAt": "2015-12-01T06:27:33Z",
-      "followers": 3734,
+      "followers": 3735,
       "following": 2,
       "repositories": 41,
       "organizations": 0
@@ -1915,7 +1915,7 @@
       "company": "@Kong",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1726061?s=256&u=3490c34534d2a2a12e2e2221ffa2f476e1bbd77d&v=4",
       "createdAt": "2012-05-10T09:58:03Z",
-      "followers": 3531,
+      "followers": 3530,
       "following": 197,
       "repositories": 178,
       "organizations": 4
@@ -1971,14 +1971,14 @@
       "company": "zknow",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18377378?s=256&u=917fe7c82a337362a1969b220908e155261ac10a&v=4",
       "createdAt": "2016-04-10T10:36:06Z",
-      "followers": 3495,
+      "followers": 3494,
       "following": 16,
       "repositories": 79,
       "organizations": 0
     },
     {
       "rank": 142,
-      "change": -1,
+      "change": 0,
       "login": "binarywang",
       "name": "Binary Wang",
       "location": "China",
@@ -1992,14 +1992,14 @@
     },
     {
       "rank": 143,
-      "change": 1,
+      "change": 0,
       "login": "shenweichen",
       "name": "weichen",
       "location": "Hangzhou, Zhejiang, China",
       "company": "project",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18311786?s=256&v=4",
       "createdAt": "2016-04-06T16:17:32Z",
-      "followers": 3478,
+      "followers": 3477,
       "following": 11,
       "repositories": 26,
       "organizations": 1
@@ -2041,14 +2041,28 @@
       "company": "Arch Linux @archlinux",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1006477?s=256&v=4",
       "createdAt": "2011-08-26T12:35:50Z",
-      "followers": 3417,
+      "followers": 3418,
       "following": 178,
       "repositories": 1773,
       "organizations": 25
     },
     {
       "rank": 147,
-      "change": 0,
+      "change": -1,
+      "login": "Mr-xn",
+      "name": "东方有鱼名为咸",
+      "location": "China",
+      "company": "学习的本质是模仿，创造的精髓在洞察。",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18260135?s=256&v=4",
+      "createdAt": "2016-04-04T10:07:20Z",
+      "followers": 3369,
+      "following": 30,
+      "repositories": 262,
+      "organizations": 0
+    },
+    {
+      "rank": 148,
+      "change": 1,
       "login": "dongweiming",
       "name": "Weiming Dong",
       "location": "Beijing, China",
@@ -2061,20 +2075,6 @@
       "organizations": 1
     },
     {
-      "rank": 148,
-      "change": 0,
-      "login": "Mr-xn",
-      "name": "东方有鱼名为咸",
-      "location": "China",
-      "company": "学习的本质是模仿，创造的精髓在洞察。",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18260135?s=256&v=4",
-      "createdAt": "2016-04-04T10:07:20Z",
-      "followers": 3368,
-      "following": 30,
-      "repositories": 261,
-      "organizations": 0
-    },
-    {
       "rank": 149,
       "change": 0,
       "login": "jackwener",
@@ -2083,9 +2083,9 @@
       "company": "@apache ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/30525741?s=256&u=16fc1212ffb8a00d02b9303638fc9ad9b602d157&v=4",
       "createdAt": "2017-07-28T11:06:31Z",
-      "followers": 3363,
+      "followers": 3366,
       "following": 277,
-      "repositories": 59,
+      "repositories": 61,
       "organizations": 5
     },
     {
@@ -2111,7 +2111,7 @@
       "company": "@apache  @tetrateio ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5441976?s=256&u=81295cafac69af5a655b94b73e839f10e6e1657b&v=4",
       "createdAt": "2013-09-12T07:04:16Z",
-      "followers": 3347,
+      "followers": 3346,
       "following": 65,
       "repositories": 156,
       "organizations": 14
@@ -2139,7 +2139,7 @@
       "company": "digoal德哥",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1920239?s=256&u=0f00a2636061258c8629f07edf7b1d081088e9f5&v=4",
       "createdAt": "2012-07-04T01:12:44Z",
-      "followers": 3322,
+      "followers": 3321,
       "following": 178,
       "repositories": 209,
       "organizations": 0
@@ -2160,21 +2160,21 @@
     },
     {
       "rank": 155,
-      "change": -1,
+      "change": 0,
       "login": "QiuChenly",
       "name": "秋城落叶",
       "location": "China",
       "company": "Google Secure Organization LLC.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/24793281?s=256&u=1e9f9b4477333b5c6db12af73484977f9482ef58&v=4",
       "createdAt": "2016-12-27T13:19:23Z",
-      "followers": 3310,
+      "followers": 3311,
       "following": 3,
       "repositories": 22,
       "organizations": 0
     },
     {
       "rank": 156,
-      "change": 1,
+      "change": 0,
       "login": "sentsim",
       "name": "贤心",
       "location": "Hangzhou, China",
@@ -2209,7 +2209,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/49931?s=256&v=4",
       "createdAt": "2009-01-28T13:21:20Z",
-      "followers": 3274,
+      "followers": 3275,
       "following": 25,
       "repositories": 82,
       "organizations": 4
@@ -2223,7 +2223,7 @@
       "company": "Guangzhou Makerbase industry Co.,Ltd",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12979070?s=256&u=2d859cea5f34fa8e64163e6797adf1336134a87c&v=4",
       "createdAt": "2015-06-20T14:52:45Z",
-      "followers": 3252,
+      "followers": 3254,
       "following": 2,
       "repositories": 92,
       "organizations": 0
@@ -2279,7 +2279,7 @@
       "company": "Shenzhen Xunlong Software CO.,Limited",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10287101?s=256&u=fc735a84b3b8841f2c8091b2c5ac98d1cccafd69&v=4",
       "createdAt": "2014-12-24T06:21:27Z",
-      "followers": 3174,
+      "followers": 3173,
       "following": 0,
       "repositories": 46,
       "organizations": 1
@@ -2300,7 +2300,7 @@
     },
     {
       "rank": 165,
-      "change": -1,
+      "change": 0,
       "login": "GuangchuangYu",
       "name": "Guangchuang Yu",
       "location": "Guangzhou, China",
@@ -2314,7 +2314,7 @@
     },
     {
       "rank": 166,
-      "change": 1,
+      "change": 0,
       "login": "CHYbeta",
       "name": "chybeta",
       "location": "China",
@@ -2363,7 +2363,7 @@
       "company": "Randynamic Studio",
       "avatarUrl": "https://avatars.githubusercontent.com/u/914329?s=256&u=192c2961bb8798433b25143d527a26039683f3b2&v=4",
       "createdAt": "2011-07-14T05:58:22Z",
-      "followers": 3122,
+      "followers": 3121,
       "following": 96,
       "repositories": 335,
       "organizations": 9
@@ -2405,7 +2405,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/18695984?s=256&u=d172c1cb2e52abfa5088e15cbfba195d0ee97ee0&v=4",
       "createdAt": "2016-04-27T07:55:14Z",
-      "followers": 3091,
+      "followers": 3092,
       "following": 48,
       "repositories": 96,
       "organizations": 1
@@ -2447,7 +2447,7 @@
       "company": "@Microsoft ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1050213?s=256&v=4",
       "createdAt": "2011-09-14T13:05:50Z",
-      "followers": 3028,
+      "followers": 3027,
       "following": 31,
       "repositories": 134,
       "organizations": 3
@@ -2489,7 +2489,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/12952226?s=256&u=36886cb911e51458e6f2fdd041f97a6f7ce64b40&v=4",
       "createdAt": "2015-06-18T12:51:49Z",
-      "followers": 3005,
+      "followers": 3007,
       "following": 0,
       "repositories": 7,
       "organizations": 0
@@ -2531,7 +2531,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/440661?s=256&v=4",
       "createdAt": "2010-10-15T11:29:51Z",
-      "followers": 2974,
+      "followers": 2975,
       "following": 219,
       "repositories": 262,
       "organizations": 3
@@ -2552,7 +2552,7 @@
     },
     {
       "rank": 183,
-      "change": -1,
+      "change": 0,
       "login": "AloneMonkey",
       "name": "Alone_Monkey",
       "location": "HangZhou, China",
@@ -2561,12 +2561,12 @@
       "createdAt": "2013-07-30T06:39:03Z",
       "followers": 2879,
       "following": 75,
-      "repositories": 44,
+      "repositories": 45,
       "organizations": 0
     },
     {
       "rank": 184,
-      "change": 1,
+      "change": 0,
       "login": "small-tou",
       "name": "SmallTou",
       "location": "china",
@@ -2615,7 +2615,7 @@
       "company": "@zenustech @parallel101 @taichi-dev",
       "avatarUrl": "https://avatars.githubusercontent.com/u/20640597?s=256&u=c6f1c47c0cebf577b786f9fc039a86059e2fa827&v=4",
       "createdAt": "2016-07-25T10:57:48Z",
-      "followers": 2788,
+      "followers": 2787,
       "following": 24,
       "repositories": 182,
       "organizations": 0
@@ -2727,7 +2727,7 @@
       "company": "VulWar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3008098?s=256&u=ccffdee7238100b59db1de428c141241a1ccc0ed&v=4",
       "createdAt": "2012-12-10T13:52:29Z",
-      "followers": 2676,
+      "followers": 2677,
       "following": 1138,
       "repositories": 217,
       "organizations": 0
@@ -2769,7 +2769,7 @@
       "company": "NJU",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62287848?s=256&u=d4a009e1468818967e9bed23e8c32b92edd2b502&v=4",
       "createdAt": "2020-03-17T11:00:58Z",
-      "followers": 2666,
+      "followers": 2668,
       "following": 0,
       "repositories": 14,
       "organizations": 0
@@ -2797,7 +2797,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/1787798?s=256&u=ecd6390cf90d35663fafcafb48d48051b5d9abcc&v=4",
       "createdAt": "2012-05-29T06:37:09Z",
-      "followers": 2658,
+      "followers": 2657,
       "following": 15,
       "repositories": 114,
       "organizations": 1
@@ -2825,37 +2825,37 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/6133685?s=256&v=4",
       "createdAt": "2013-12-08T05:13:38Z",
-      "followers": 2645,
+      "followers": 2644,
       "following": 31,
       "repositories": 35,
       "organizations": 2
     },
     {
       "rank": 203,
-      "change": 0,
-      "login": "WangXuan95",
-      "name": "Dr.W.X",
-      "location": "China",
-      "company": "Univ. of Sci. & Tech. of China (USTC)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20251744?s=256&u=172b663108f6e4b4597c68472a1135bb3aa6fb6f&v=4",
-      "createdAt": "2016-07-02T04:04:23Z",
-      "followers": 2615,
-      "following": 112,
-      "repositories": 39,
-      "organizations": 0
-    },
-    {
-      "rank": 204,
-      "change": 0,
+      "change": -1,
       "login": "maotoumao",
       "name": "猫头猫",
       "location": "Beijing, China",
       "company": "Microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/31655147?s=256&u=72dc03b528a0f965b35fa41d48bf47eaff33f0af&v=4",
       "createdAt": "2017-09-05T11:31:05Z",
-      "followers": 2609,
+      "followers": 2614,
       "following": 11,
       "repositories": 59,
+      "organizations": 0
+    },
+    {
+      "rank": 204,
+      "change": 1,
+      "login": "WangXuan95",
+      "name": "Dr.W.X",
+      "location": "China",
+      "company": "Univ. of Sci. & Tech. of China (USTC)",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20251744?s=256&u=172b663108f6e4b4597c68472a1135bb3aa6fb6f&v=4",
+      "createdAt": "2016-07-02T04:04:23Z",
+      "followers": 2613,
+      "following": 112,
+      "repositories": 39,
       "organizations": 0
     },
     {
@@ -2881,7 +2881,7 @@
       "company": "@macacajs @nodejs @codefuse-ai @antgroup @weavefox",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1011681?s=256&u=a0c975f5cefcb95ff1edf103638b4ad0f07dcf8d&v=4",
       "createdAt": "2011-08-29T11:34:58Z",
-      "followers": 2589,
+      "followers": 2588,
       "following": 92,
       "repositories": 199,
       "organizations": 23
@@ -2923,7 +2923,7 @@
       "company": "@alibaba ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5378924?s=256&u=608c6e6695c1af1975a9691a99c0cb75e9b17f7f&v=4",
       "createdAt": "2013-09-04T04:49:06Z",
-      "followers": 2569,
+      "followers": 2568,
       "following": 20,
       "repositories": 72,
       "organizations": 4
@@ -2958,21 +2958,7 @@
     },
     {
       "rank": 212,
-      "change": 0,
-      "login": "timqian",
-      "name": "Tim Qian",
-      "location": "ChongQing, China",
-      "company": "Home",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5512552?s=256&u=58b8da78b1f5cf94993062906f80d9775d51cf90&v=4",
-      "createdAt": "2013-09-22T12:51:51Z",
-      "followers": 2541,
-      "following": 230,
-      "repositories": 214,
-      "organizations": 5
-    },
-    {
-      "rank": 213,
-      "change": 0,
+      "change": -1,
       "login": "ZHENFENG13",
       "name": "十三",
       "location": "HangZhou, China",
@@ -2985,6 +2971,20 @@
       "organizations": 0
     },
     {
+      "rank": 213,
+      "change": 1,
+      "login": "timqian",
+      "name": "Tim Qian",
+      "location": "ChongQing, China",
+      "company": "Home",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5512552?s=256&u=58b8da78b1f5cf94993062906f80d9775d51cf90&v=4",
+      "createdAt": "2013-09-22T12:51:51Z",
+      "followers": 2539,
+      "following": 230,
+      "repositories": 214,
+      "organizations": 5
+    },
+    {
       "rank": 214,
       "change": 0,
       "login": "Skykai521",
@@ -2993,7 +2993,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/8402109?s=256&u=a3c158180fa81778196a263f2ae6852ba4545051&v=4",
       "createdAt": "2014-08-09T12:14:27Z",
-      "followers": 2533,
+      "followers": 2534,
       "following": 195,
       "repositories": 31,
       "organizations": 0
@@ -3007,7 +3007,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/1500781?s=256&u=39d7e9d3cc0d0a0799d3ceeb965e6b270d9f5d09&v=4",
       "createdAt": "2012-03-04T23:12:34Z",
-      "followers": 2530,
+      "followers": 2529,
       "following": 46,
       "repositories": 455,
       "organizations": 7
@@ -3049,7 +3049,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/31466456?s=256&u=036eaf15c5a8f3cd22bf00f32c9faae627e9e753&v=4",
       "createdAt": "2017-08-30T06:02:27Z",
-      "followers": 2496,
+      "followers": 2498,
       "following": 4,
       "repositories": 38,
       "organizations": 1
@@ -3091,7 +3091,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/41804496?s=256&u=5b7779f83f12fed3959226be267625cf0952f1aa&v=4",
       "createdAt": "2018-07-27T19:24:04Z",
-      "followers": 2488,
+      "followers": 2490,
       "following": 71,
       "repositories": 109,
       "organizations": 4
@@ -3161,7 +3161,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/15783049?s=256&u=86f380636f7c09b86788a977ea96272cb7484a30&v=4",
       "createdAt": "2015-11-10T13:48:54Z",
-      "followers": 2414,
+      "followers": 2415,
       "following": 36,
       "repositories": 48,
       "organizations": 1
@@ -3189,7 +3189,7 @@
       "company": "@TheAlgorithms @Doocs",
       "avatarUrl": "https://avatars.githubusercontent.com/u/21008209?s=256&u=ddfd8ee373ff312abddd445c4d4d5398fdfe7b30&v=4",
       "createdAt": "2016-08-13T12:43:32Z",
-      "followers": 2399,
+      "followers": 2398,
       "following": 2,
       "repositories": 30,
       "organizations": 2
@@ -3203,7 +3203,7 @@
       "company": "Microsoft, Windows AI + Inbox Apps",
       "avatarUrl": "https://avatars.githubusercontent.com/u/27713596?s=256&u=ef9e25b1458621b8ca6e86c34a26e1f43016946f&v=4",
       "createdAt": "2017-04-18T01:09:50Z",
-      "followers": 2381,
+      "followers": 2382,
       "following": 16,
       "repositories": 109,
       "organizations": 0
@@ -3238,21 +3238,21 @@
     },
     {
       "rank": 232,
-      "change": -2,
+      "change": 0,
       "login": "OpenGithubs",
       "name": "OpenGithubs",
       "location": "China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/116132402?s=256&u=02f7b00f3620cb004826f178885e60b69b0be07f&v=4",
       "createdAt": "2022-10-19T01:53:24Z",
-      "followers": 2370,
+      "followers": 2371,
       "following": 17,
       "repositories": 63,
       "organizations": 0
     },
     {
       "rank": 233,
-      "change": 1,
+      "change": 0,
       "login": "gias-uddin-swe",
       "name": "Gias Uddin",
       "location": "Kunming, Yunnan, China",
@@ -3266,7 +3266,7 @@
     },
     {
       "rank": 234,
-      "change": 1,
+      "change": 0,
       "login": "android-cjj",
       "name": "陈继军",
       "location": "guangzhou,China",
@@ -3301,7 +3301,7 @@
       "company": "Keep climbing",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43960064?s=256&u=3f0d393870149e009bddc35d16ad46c18310813c&v=4",
       "createdAt": "2018-10-08T13:16:15Z",
-      "followers": 2333,
+      "followers": 2335,
       "following": 23,
       "repositories": 87,
       "organizations": 2
@@ -3378,7 +3378,7 @@
     },
     {
       "rank": 242,
-      "change": -1,
+      "change": 0,
       "login": "nilaoda",
       "name": "nilaoda",
       "location": "China",
@@ -3392,7 +3392,7 @@
     },
     {
       "rank": 243,
-      "change": 1,
+      "change": 0,
       "login": "SpikeKing",
       "name": "C. L. Wang",
       "location": "China",
@@ -3462,7 +3462,21 @@
     },
     {
       "rank": 248,
-      "change": -3,
+      "change": -1,
+      "login": "AabyssZG",
+      "name": "曾哥",
+      "location": "China",
+      "company": "Aabyss Team",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54609266?s=256&u=cdfc94c72427c3354691e666dd0c125335d9ecfa&v=4",
+      "createdAt": "2019-08-28T01:49:58Z",
+      "followers": 2169,
+      "following": 181,
+      "repositories": 58,
+      "organizations": 3
+    },
+    {
+      "rank": 249,
+      "change": 1,
       "login": "geffzhang",
       "name": "geffzhang",
       "location": "Shenzhen,China",
@@ -3475,22 +3489,8 @@
       "organizations": 0
     },
     {
-      "rank": 249,
-      "change": 1,
-      "login": "AabyssZG",
-      "name": "曾哥",
-      "location": "China",
-      "company": "Aabyss Team",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54609266?s=256&u=cdfc94c72427c3354691e666dd0c125335d9ecfa&v=4",
-      "createdAt": "2019-08-28T01:49:58Z",
-      "followers": 2167,
-      "following": 181,
-      "repositories": 58,
-      "organizations": 3
-    },
-    {
       "rank": 250,
-      "change": 1,
+      "change": 0,
       "login": "MaxwellGengYF",
       "name": "Maxwell Geng",
       "location": "ShangHai, China",
@@ -3504,7 +3504,7 @@
     },
     {
       "rank": 251,
-      "change": 1,
+      "change": 0,
       "login": "forezp",
       "name": "方志朋",
       "location": "ShenZhen,China",
@@ -3595,7 +3595,7 @@
       "company": "Xidian University",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15265215?s=256&u=467ccb7dd651c03331351397f7e53f88ad8ab7ca&v=4",
       "createdAt": "2015-10-23T14:02:41Z",
-      "followers": 2084,
+      "followers": 2085,
       "following": 762,
       "repositories": 24,
       "organizations": 3
@@ -3609,7 +3609,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/19661255?s=256&u=5f753e9fd2f9b810c1f54483490112b561ce3c05&v=4",
       "createdAt": "2016-05-31T06:02:57Z",
-      "followers": 2083,
+      "followers": 2084,
       "following": 40,
       "repositories": 43,
       "organizations": 0
@@ -3623,7 +3623,7 @@
       "company": "University of Macau",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8390471?s=256&u=e27e08733aec370652d577408356702c9f83f42e&v=4",
       "createdAt": "2014-08-08T01:45:54Z",
-      "followers": 2083,
+      "followers": 2084,
       "following": 602,
       "repositories": 233,
       "organizations": 0
@@ -3707,7 +3707,7 @@
       "company": "家里蹲有限公司",
       "avatarUrl": "https://avatars.githubusercontent.com/u/49217418?s=256&u=ecf9314d0f21b70cde7050509aaeb14d9acc393f&v=4",
       "createdAt": "2019-04-03T01:26:20Z",
-      "followers": 2040,
+      "followers": 2041,
       "following": 248,
       "repositories": 180,
       "organizations": 3
@@ -3805,7 +3805,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/19245504?s=256&u=7f71356c399a34aae2ed37d24980a5de434bce21&v=4",
       "createdAt": "2016-05-08T01:47:36Z",
-      "followers": 2002,
+      "followers": 2001,
       "following": 339,
       "repositories": 184,
       "organizations": 2
@@ -3826,7 +3826,21 @@
     },
     {
       "rank": 274,
-      "change": 0,
+      "change": -1,
+      "login": "iamkun",
+      "name": null,
+      "location": "Shanghai, China",
+      "company": "@ElemeFE ",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17680888?s=256&u=4bbc550a2b6c37cdbc0bff92c72e73e53757d5c1&v=4",
+      "createdAt": "2016-03-06T02:15:10Z",
+      "followers": 1989,
+      "following": 11,
+      "repositories": 16,
+      "organizations": 2
+    },
+    {
+      "rank": 275,
+      "change": 1,
       "login": "ljpzzz",
       "name": "刘建平(Pinard Liu)",
       "location": "Guangzhou, China",
@@ -3839,20 +3853,6 @@
       "organizations": 0
     },
     {
-      "rank": 275,
-      "change": 0,
-      "login": "iamkun",
-      "name": null,
-      "location": "Shanghai, China",
-      "company": "@ElemeFE ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17680888?s=256&u=4bbc550a2b6c37cdbc0bff92c72e73e53757d5c1&v=4",
-      "createdAt": "2016-03-06T02:15:10Z",
-      "followers": 1987,
-      "following": 11,
-      "repositories": 16,
-      "organizations": 2
-    },
-    {
       "rank": 276,
       "change": 0,
       "login": "ZhangHanDong",
@@ -3861,14 +3861,14 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/27893?s=256&v=4",
       "createdAt": "2008-10-07T08:25:12Z",
-      "followers": 1977,
+      "followers": 1976,
       "following": 186,
       "repositories": 308,
       "organizations": 0
     },
     {
       "rank": 277,
-      "change": -1,
+      "change": 0,
       "login": "hluwa",
       "name": "葫芦娃",
       "location": "China, Swatow",
@@ -3882,7 +3882,7 @@
     },
     {
       "rank": 278,
-      "change": 1,
+      "change": 0,
       "login": "yutiansut",
       "name": "Vincent yu",
       "location": "Hangzhou, China",
@@ -3903,14 +3903,14 @@
       "company": "South China University of Technology",
       "avatarUrl": "https://avatars.githubusercontent.com/u/39998050?s=256&v=4",
       "createdAt": "2018-06-06T14:53:43Z",
-      "followers": 1968,
+      "followers": 1969,
       "following": 232,
       "repositories": 116,
       "organizations": 0
     },
     {
       "rank": 280,
-      "change": -1,
+      "change": 0,
       "login": "terrymanu",
       "name": "Liang Zhang",
       "location": "Beijing China",
@@ -3924,7 +3924,7 @@
     },
     {
       "rank": 281,
-      "change": 1,
+      "change": 0,
       "login": "hyper0x",
       "name": "HyL",
       "location": "Beijing, China",
@@ -4003,7 +4003,7 @@
       "createdAt": "2017-06-28T01:40:45Z",
       "followers": 1932,
       "following": 130,
-      "repositories": 277,
+      "repositories": 278,
       "organizations": 9
     },
     {
@@ -4043,7 +4043,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/13494930?s=256&u=07364ab7d0c8e42234e8f3d59401a680f7b0a3df&v=4",
       "createdAt": "2015-07-25T09:06:56Z",
-      "followers": 1919,
+      "followers": 1918,
       "following": 20,
       "repositories": 19,
       "organizations": 1
@@ -4065,34 +4065,34 @@
     {
       "rank": 291,
       "change": -1,
-      "login": "zangqilong198812",
-      "name": "Yegucheng",
-      "location": "China",
-      "company": "@RethinkingStudio",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8814535?s=256&u=3edb07e10e7299ffc6972cf7b9a001bc68646f0b&v=4",
-      "createdAt": "2014-09-18T01:49:42Z",
-      "followers": 1896,
-      "following": 67,
-      "repositories": 68,
-      "organizations": 1
-    },
-    {
-      "rank": 292,
-      "change": 1,
       "login": "icarusion",
       "name": "Aresn Liang",
       "location": "BeiJing, China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/5370542?s=256&u=b0a252d829f79aa37f65efeeaf114a399b6aae5a&v=4",
       "createdAt": "2013-09-03T07:06:17Z",
-      "followers": 1895,
+      "followers": 1896,
       "following": 23,
       "repositories": 82,
       "organizations": 3
     },
     {
+      "rank": 292,
+      "change": 1,
+      "login": "zangqilong198812",
+      "name": "Yegucheng",
+      "location": "China",
+      "company": "@RethinkingStudio",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8814535?s=256&u=3edb07e10e7299ffc6972cf7b9a001bc68646f0b&v=4",
+      "createdAt": "2014-09-18T01:49:42Z",
+      "followers": 1895,
+      "following": 67,
+      "repositories": 68,
+      "organizations": 1
+    },
+    {
       "rank": 293,
-      "change": -1,
+      "change": 0,
       "login": "MartinRGB",
       "name": "MartinRGB",
       "location": "Beijing,China",
@@ -4106,7 +4106,7 @@
     },
     {
       "rank": 294,
-      "change": 1,
+      "change": 0,
       "login": "brickspert",
       "name": "砖家",
       "location": "Hangzhou, China",
@@ -4169,7 +4169,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/16551733?s=256&u=0d6437de7d96a6b559df49c99578adf5771952a5&v=4",
       "createdAt": "2016-01-05T04:00:33Z",
-      "followers": 1873,
+      "followers": 1874,
       "following": 4569,
       "repositories": 89,
       "organizations": 0
@@ -4239,7 +4239,7 @@
       "company": "@maimemo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32575846?s=256&u=7ff6c4fe5733217827081e1b72272a1bc5c667ae&v=4",
       "createdAt": "2017-10-06T15:29:15Z",
-      "followers": 1841,
+      "followers": 1842,
       "following": 71,
       "repositories": 121,
       "organizations": 1
@@ -4323,7 +4323,7 @@
       "company": "bytedance",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2108595?s=256&u=aa6d4a6f3276fe81acdce99278221d10671dd06d&v=4",
       "createdAt": "2012-08-07T07:58:13Z",
-      "followers": 1808,
+      "followers": 1807,
       "following": 48,
       "repositories": 401,
       "organizations": 1
@@ -4393,7 +4393,7 @@
       "company": "@ByteDance",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10174178?s=256&u=697e8f81b332f57568b5b3b082eb5a105ffdd315&v=4",
       "createdAt": "2014-12-13T07:18:12Z",
-      "followers": 1785,
+      "followers": 1786,
       "following": 12,
       "repositories": 448,
       "organizations": 8
@@ -4414,7 +4414,21 @@
     },
     {
       "rank": 316,
-      "change": 0,
+      "change": -2,
+      "login": "lxlynx",
+      "name": "Alexander Cardoza",
+      "location": "Hangzhou, China",
+      "company": "LynxFlow",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/324573839?s=256&v=4",
+      "createdAt": "2026-09-03T17:13:10Z",
+      "followers": 1775,
+      "following": 203404,
+      "repositories": 7,
+      "organizations": 0
+    },
+    {
+      "rank": 317,
+      "change": 1,
       "login": "qiurunze123",
       "name": "Geek.Q",
       "location": "hangzhou china",
@@ -4427,8 +4441,8 @@
       "organizations": 0
     },
     {
-      "rank": 317,
-      "change": 0,
+      "rank": 318,
+      "change": 1,
       "login": "KindXiaoming",
       "name": "Ziming Liu",
       "location": "Beijing, China",
@@ -4441,22 +4455,8 @@
       "organizations": 0
     },
     {
-      "rank": 318,
-      "change": -2,
-      "login": "lxlynx",
-      "name": "Alexander Cardoza",
-      "location": "Hangzhou, China",
-      "company": "LynxFlow",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/324573839?s=256&v=4",
-      "createdAt": "2026-09-03T17:13:10Z",
-      "followers": 1767,
-      "following": 203409,
-      "repositories": 7,
-      "organizations": 0
-    },
-    {
       "rank": 319,
-      "change": 1,
+      "change": 0,
       "login": "lecepin",
       "name": "乐平",
       "location": "Hangzhou China",
@@ -4470,7 +4470,7 @@
     },
     {
       "rank": 320,
-      "change": 1,
+      "change": 0,
       "login": "inferjay",
       "name": "脉脉不得语",
       "location": "China",
@@ -4589,7 +4589,7 @@
       "company": "Netease",
       "avatarUrl": "https://avatars.githubusercontent.com/u/731333?s=256&u=13141d7c90ac44fcebd5e0865633b1ccca417226&v=4",
       "createdAt": "2011-04-15T11:10:48Z",
-      "followers": 1707,
+      "followers": 1706,
       "following": 48,
       "repositories": 71,
       "organizations": 2
@@ -4638,7 +4638,7 @@
     },
     {
       "rank": 332,
-      "change": -1,
+      "change": 0,
       "login": "WeActStudio",
       "name": "WeAct Studio",
       "location": "GuangDong,China",
@@ -4652,7 +4652,7 @@
     },
     {
       "rank": 333,
-      "change": 1,
+      "change": 0,
       "login": "mocheng",
       "name": "Morgan Cheng",
       "location": "Beijing, China",
@@ -4687,14 +4687,14 @@
       "company": "CASIA",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11751752?s=256&u=2308701556d4ffb3e015707576f25c4dcb3ef35e&v=4",
       "createdAt": "2015-04-01T09:18:29Z",
-      "followers": 1682,
+      "followers": 1681,
       "following": 86,
       "repositories": 39,
       "organizations": 1
     },
     {
       "rank": 336,
-      "change": -1,
+      "change": 0,
       "login": "LofiSu",
       "name": "LofiSu",
       "location": "China",
@@ -4708,7 +4708,7 @@
     },
     {
       "rank": 337,
-      "change": 1,
+      "change": 0,
       "login": "huanglong-zz",
       "name": "Scott Dong",
       "location": "HangZhou China",
@@ -4771,7 +4771,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/20208270?s=256&u=68601ab24c6c2b333c9772df51fbf0e27a0adde6&v=4",
       "createdAt": "2016-06-29T14:25:02Z",
-      "followers": 1649,
+      "followers": 1650,
       "following": 19156,
       "repositories": 35,
       "organizations": 0
@@ -4827,7 +4827,7 @@
       "company": "@meituan -> @kuaishou -> @shopee",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5379711?s=256&u=dc7aec90dd77ff96cad8fced3ff9b4e7db8d024d&v=4",
       "createdAt": "2013-09-04T07:07:59Z",
-      "followers": 1627,
+      "followers": 1626,
       "following": 349,
       "repositories": 80,
       "organizations": 0
@@ -4953,7 +4953,7 @@
       "company": "AgileX Robotics CO,.ltd",
       "avatarUrl": "https://avatars.githubusercontent.com/u/53333772?s=256&u=f108dde77f08c91441dee27103c1e29fc2df8a43&v=4",
       "createdAt": "2019-07-26T08:19:21Z",
-      "followers": 1591,
+      "followers": 1592,
       "following": 1,
       "repositories": 100,
       "organizations": 0
@@ -4967,7 +4967,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/6831019?s=256&u=3b4c0529c033f5a2a36a0591415e0dcc9327c274&v=4",
       "createdAt": "2014-03-02T13:06:47Z",
-      "followers": 1583,
+      "followers": 1582,
       "following": 309,
       "repositories": 230,
       "organizations": 5
@@ -5044,7 +5044,7 @@
     },
     {
       "rank": 361,
-      "change": -1,
+      "change": 0,
       "login": "looly",
       "name": "Golden Looly",
       "location": "Beijing,China",
@@ -5058,7 +5058,7 @@
     },
     {
       "rank": 362,
-      "change": 1,
+      "change": 0,
       "login": "youxiachai",
       "name": "youxiachai",
       "location": "China Canton Guangzhou",
@@ -5072,7 +5072,21 @@
     },
     {
       "rank": 363,
-      "change": -1,
+      "change": -2,
+      "login": "ZigaoWang",
+      "name": "Zigao Wang",
+      "location": "Shanghai, China",
+      "company": "YK Pao School",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/102006756?s=256&u=8b2dcdd9cdc8b71ed2bd483a8668fc29876207d0&v=4",
+      "createdAt": "2022-03-21T03:01:30Z",
+      "followers": 1547,
+      "following": 14799,
+      "repositories": 193,
+      "organizations": 9
+    },
+    {
+      "rank": 364,
+      "change": 1,
       "login": "zhiwehu",
       "name": "Jeffrey Hu",
       "location": "Hefei, Anhui, China",
@@ -5085,7 +5099,7 @@
       "organizations": 0
     },
     {
-      "rank": 364,
+      "rank": 365,
       "change": 1,
       "login": "teaey",
       "name": "happyending",
@@ -5093,28 +5107,14 @@
       "company": "@alibaba @taobao",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3061252?s=256&u=b7045e2fd8ae0928302254427b68816587de6548&v=4",
       "createdAt": "2012-12-17T08:18:15Z",
-      "followers": 1544,
+      "followers": 1543,
       "following": 48,
       "repositories": 35,
       "organizations": 2
     },
     {
-      "rank": 365,
-      "change": -1,
-      "login": "ZigaoWang",
-      "name": "Zigao Wang",
-      "location": "Shanghai, China",
-      "company": "YK Pao School",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/102006756?s=256&u=8b2dcdd9cdc8b71ed2bd483a8668fc29876207d0&v=4",
-      "createdAt": "2022-03-21T03:01:30Z",
-      "followers": 1542,
-      "following": 14800,
-      "repositories": 193,
-      "organizations": 9
-    },
-    {
       "rank": 366,
-      "change": 1,
+      "change": 0,
       "login": "lyhue1991",
       "name": "一个有毅力的吃货",
       "location": "Beijing China",
@@ -5128,7 +5128,21 @@
     },
     {
       "rank": 367,
-      "change": 0,
+      "change": -1,
+      "login": "alibaba-oss",
+      "name": "Alibaba OSS",
+      "location": "China,Hangzhou",
+      "company": "Alibaba Group Holding Limited",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13583768?s=256&u=bc78c7e5f9515e2ed3b95fbc4efaf9c0f1a5eccc&v=4",
+      "createdAt": "2015-07-31T06:39:54Z",
+      "followers": 1540,
+      "following": 2,
+      "repositories": 49,
+      "organizations": 4
+    },
+    {
+      "rank": 368,
+      "change": 1,
       "login": "ddiu8081",
       "name": "Diu",
       "location": "Beijing, China",
@@ -5141,50 +5155,36 @@
       "organizations": 3
     },
     {
-      "rank": 368,
-      "change": 0,
-      "login": "alibaba-oss",
-      "name": "Alibaba OSS",
-      "location": "China,Hangzhou",
-      "company": "Alibaba Group Holding Limited",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13583768?s=256&u=bc78c7e5f9515e2ed3b95fbc4efaf9c0f1a5eccc&v=4",
-      "createdAt": "2015-07-31T06:39:54Z",
-      "followers": 1537,
-      "following": 2,
-      "repositories": 49,
-      "organizations": 4
-    },
-    {
       "rank": 369,
-      "change": 0,
-      "login": "mannaandpoem",
-      "name": "Manna Liang",
-      "location": "ShenZhen China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/52203545?s=256&u=e5e436f79fced21c44c16cc82e4f851c6f9d582d&v=4",
-      "createdAt": "2019-06-25T11:51:33Z",
-      "followers": 1533,
-      "following": 40,
-      "repositories": 51,
-      "organizations": 0
-    },
-    {
-      "rank": 370,
-      "change": -2,
+      "change": -1,
       "login": "bestony",
       "name": "白宦成",
       "location": "Tianjin，China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/13283837?s=256&u=2ad6eac83cea1173f8781a0bf1652205cefb03c3&v=4",
       "createdAt": "2015-07-11T03:40:31Z",
-      "followers": 1533,
+      "followers": 1535,
       "following": 112,
       "repositories": 237,
       "organizations": 3
     },
     {
-      "rank": 371,
+      "rank": 370,
       "change": 1,
+      "login": "mannaandpoem",
+      "name": "Manna Liang",
+      "location": "ShenZhen China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52203545?s=256&u=e5e436f79fced21c44c16cc82e4f851c6f9d582d&v=4",
+      "createdAt": "2019-06-25T11:51:33Z",
+      "followers": 1534,
+      "following": 40,
+      "repositories": 51,
+      "organizations": 0
+    },
+    {
+      "rank": 371,
+      "change": 0,
       "login": "ShaoqingRen",
       "name": "Shaoqing Ren",
       "location": "China",
@@ -5198,7 +5198,7 @@
     },
     {
       "rank": 372,
-      "change": 1,
+      "change": 0,
       "login": "tualatrix",
       "name": "Tualatrix Chou",
       "location": "Hangzhou, China",
@@ -5219,7 +5219,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/1710912?s=256&u=e83b54945e0289e43a17e9b7422dd71fbd7b71fa&v=4",
       "createdAt": "2012-05-06T15:55:00Z",
-      "followers": 1526,
+      "followers": 1527,
       "following": 482,
       "repositories": 210,
       "organizations": 3
@@ -5240,7 +5240,21 @@
     },
     {
       "rank": 375,
-      "change": 0,
+      "change": -1,
+      "login": "codeskyblue",
+      "name": "codeskyblue",
+      "location": "Hangzhou China",
+      "company": "Didi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3281689?s=256&u=39ec4bc0d35cddcc7cbd00ed0c903f9b8799a22c&v=4",
+      "createdAt": "2013-01-16T03:31:55Z",
+      "followers": 1518,
+      "following": 31,
+      "repositories": 328,
+      "organizations": 7
+    },
+    {
+      "rank": 376,
+      "change": 1,
       "login": "hongqn",
       "name": "Qiangning Hong",
       "location": "Beijing, China",
@@ -5251,20 +5265,6 @@
       "following": 17,
       "repositories": 95,
       "organizations": 0
-    },
-    {
-      "rank": 376,
-      "change": 0,
-      "login": "codeskyblue",
-      "name": "codeskyblue",
-      "location": "Hangzhou China",
-      "company": "Didi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3281689?s=256&u=39ec4bc0d35cddcc7cbd00ed0c903f9b8799a22c&v=4",
-      "createdAt": "2013-01-16T03:31:55Z",
-      "followers": 1517,
-      "following": 31,
-      "repositories": 328,
-      "organizations": 7
     },
     {
       "rank": 377,
@@ -5311,20 +5311,6 @@
     {
       "rank": 380,
       "change": -1,
-      "login": "wangrunji0408",
-      "name": "Runji Wang",
-      "location": "Beijing, China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15158738?s=256&u=3c7f9c3068cd1fe1248f99d3cb24f62eafda5a80&v=4",
-      "createdAt": "2015-10-16T13:47:25Z",
-      "followers": 1498,
-      "following": 96,
-      "repositories": 125,
-      "organizations": 4
-    },
-    {
-      "rank": 381,
-      "change": 1,
       "login": "miantiao-me",
       "name": "面条",
       "location": "NanJing,China",
@@ -5335,6 +5321,20 @@
       "following": 138,
       "repositories": 98,
       "organizations": 0
+    },
+    {
+      "rank": 381,
+      "change": 1,
+      "login": "wangrunji0408",
+      "name": "Runji Wang",
+      "location": "Beijing, China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15158738?s=256&u=3c7f9c3068cd1fe1248f99d3cb24f62eafda5a80&v=4",
+      "createdAt": "2015-10-16T13:47:25Z",
+      "followers": 1497,
+      "following": 96,
+      "repositories": 127,
+      "organizations": 4
     },
     {
       "rank": 382,
@@ -5430,7 +5430,7 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/44069?s=256&u=e3f4726a625e9df31e5fb5dc8220833dfdb524c7&v=4",
       "createdAt": "2009-01-04T09:25:00Z",
       "followers": 1485,
-      "following": 263,
+      "following": 264,
       "repositories": 317,
       "organizations": 2
     },
@@ -5443,7 +5443,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/15962539?s=256&u=92db8e1aaacb25f54942d18300bdd0388f6bbf6b&v=4",
       "createdAt": "2015-11-22T02:13:20Z",
-      "followers": 1482,
+      "followers": 1481,
       "following": 424,
       "repositories": 112,
       "organizations": 1
@@ -5479,6 +5479,20 @@
     {
       "rank": 392,
       "change": -1,
+      "login": "safe6Sec",
+      "name": "safe6",
+      "location": "kunming,China",
+      "company": "home",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26316334?s=256&u=4087d3ff16d9868d4af580b9925578370e32a789&v=4",
+      "createdAt": "2017-03-10T02:39:43Z",
+      "followers": 1468,
+      "following": 447,
+      "repositories": 123,
+      "organizations": 0
+    },
+    {
+      "rank": 393,
+      "change": 1,
       "login": "crifan",
       "name": "Crifan Li",
       "location": "Suzhou, China",
@@ -5488,20 +5502,6 @@
       "followers": 1467,
       "following": 2,
       "repositories": 289,
-      "organizations": 0
-    },
-    {
-      "rank": 393,
-      "change": 1,
-      "login": "safe6Sec",
-      "name": "safe6",
-      "location": "kunming,China",
-      "company": "home",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26316334?s=256&u=4087d3ff16d9868d4af580b9925578370e32a789&v=4",
-      "createdAt": "2017-03-10T02:39:43Z",
-      "followers": 1467,
-      "following": 447,
-      "repositories": 123,
       "organizations": 0
     },
     {
@@ -5576,7 +5576,7 @@
     },
     {
       "rank": 399,
-      "change": -1,
+      "change": 0,
       "login": "zombieJ",
       "name": "二货爱吃白萝卜",
       "location": "Shanghai, China",
@@ -5590,21 +5590,35 @@
     },
     {
       "rank": 400,
-      "change": 1,
+      "change": 0,
       "login": "ThirtyDegreesRay",
       "name": "30度的射线",
       "location": "NanJing, China",
       "company": "terminus.io",
       "avatarUrl": "https://avatars.githubusercontent.com/u/9625508?s=256&u=2e3987176a0c60fcdfa3d6407e2f07df77cc395d&v=4",
       "createdAt": "2014-11-08T13:24:09Z",
-      "followers": 1438,
+      "followers": 1439,
       "following": 15,
       "repositories": 4,
       "organizations": 1
     },
     {
       "rank": 401,
-      "change": 0,
+      "change": -1,
+      "login": "huihut",
+      "name": "huihut",
+      "location": "Guangzhou, China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23519480?s=256&u=26a7af910c0edb7be47b9a2f4241b22bb26e3607&v=4",
+      "createdAt": "2016-11-17T08:32:33Z",
+      "followers": 1437,
+      "following": 93,
+      "repositories": 50,
+      "organizations": 2
+    },
+    {
+      "rank": 402,
+      "change": 1,
       "login": "daquexian",
       "name": "daquexian",
       "location": "China",
@@ -5615,20 +5629,6 @@
       "following": 57,
       "repositories": 105,
       "organizations": 4
-    },
-    {
-      "rank": 402,
-      "change": 0,
-      "login": "huihut",
-      "name": "huihut",
-      "location": "Guangzhou, China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/23519480?s=256&u=26a7af910c0edb7be47b9a2f4241b22bb26e3607&v=4",
-      "createdAt": "2016-11-17T08:32:33Z",
-      "followers": 1436,
-      "following": 93,
-      "repositories": 50,
-      "organizations": 2
     },
     {
       "rank": 403,
@@ -5660,21 +5660,35 @@
     },
     {
       "rank": 405,
-      "change": 0,
+      "change": -9,
+      "login": "t8y2",
+      "name": "t8y2",
+      "location": "China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?s=256&u=8d7722cf86341f838611cfe5a3f6c65a48893035&v=4",
+      "createdAt": "2021-01-25T08:48:01Z",
+      "followers": 1430,
+      "following": 6,
+      "repositories": 63,
+      "organizations": 0
+    },
+    {
+      "rank": 406,
+      "change": 1,
       "login": "allencloud",
       "name": "Allen Sun",
       "location": "Hangzhou, China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/9465626?s=256&u=c756ad67b775fd0968dbfe5aae2703adf5b079ab&v=4",
       "createdAt": "2014-10-30T16:19:27Z",
-      "followers": 1427,
+      "followers": 1426,
       "following": 178,
       "repositories": 115,
       "organizations": 5
     },
     {
-      "rank": 406,
-      "change": 0,
+      "rank": 407,
+      "change": 1,
       "login": "huandu",
       "name": "Huan Du",
       "location": "Beijing, China",
@@ -5687,22 +5701,36 @@
       "organizations": 0
     },
     {
-      "rank": 407,
-      "change": -1,
+      "rank": 408,
+      "change": 1,
       "login": "SharingSource",
       "name": null,
       "location": "China",
       "company": "LogicTech",
       "avatarUrl": "https://avatars.githubusercontent.com/u/77527133?s=256&u=114e6351b279d9c043dcd9765d141b28ebbf95c0&v=4",
       "createdAt": "2021-01-16T07:38:41Z",
-      "followers": 1419,
+      "followers": 1420,
       "following": 0,
       "repositories": 7,
       "organizations": 0
     },
     {
-      "rank": 408,
-      "change": 1,
+      "rank": 409,
+      "change": -1,
+      "login": "houbb",
+      "name": "老马啸西风",
+      "location": "shanghai@china",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18375710?s=256&u=5e06158e37b8c0b671c1df202e309eab00073d9d&v=4",
+      "createdAt": "2016-04-10T07:48:28Z",
+      "followers": 1418,
+      "following": 2,
+      "repositories": 75,
+      "organizations": 0
+    },
+    {
+      "rank": 410,
+      "change": 2,
       "login": "07akioni",
       "name": "07akioni",
       "location": "China",
@@ -5715,8 +5743,8 @@
       "organizations": 0
     },
     {
-      "rank": 409,
-      "change": 0,
+      "rank": 411,
+      "change": 2,
       "login": "Juude",
       "name": "Jinde.Song",
       "location": "HangZhou,China",
@@ -5729,22 +5757,8 @@
       "organizations": 5
     },
     {
-      "rank": 410,
-      "change": 0,
-      "login": "houbb",
-      "name": "老马啸西风",
-      "location": "shanghai@china",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18375710?s=256&u=5e06158e37b8c0b671c1df202e309eab00073d9d&v=4",
-      "createdAt": "2016-04-10T07:48:28Z",
-      "followers": 1417,
-      "following": 2,
-      "repositories": 75,
-      "organizations": 0
-    },
-    {
-      "rank": 411,
-      "change": 0,
+      "rank": 412,
+      "change": 1,
       "login": "electech6",
       "name": "chengxiaoliu",
       "location": "Shanghai, CHINA",
@@ -5757,8 +5771,8 @@
       "organizations": 0
     },
     {
-      "rank": 412,
-      "change": 0,
+      "rank": 413,
+      "change": 1,
       "login": "wklken",
       "name": "wklken",
       "location": "ShenZhen China",
@@ -5771,8 +5785,8 @@
       "organizations": 0
     },
     {
-      "rank": 413,
-      "change": 0,
+      "rank": 414,
+      "change": 1,
       "login": "lijin-THU",
       "name": "Jin Li",
       "location": "Beijing, China",
@@ -5785,22 +5799,8 @@
       "organizations": 0
     },
     {
-      "rank": 414,
-      "change": -14,
-      "login": "t8y2",
-      "name": "t8y2",
-      "location": "China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?s=256&u=8d7722cf86341f838611cfe5a3f6c65a48893035&v=4",
-      "createdAt": "2021-01-25T08:48:01Z",
-      "followers": 1410,
-      "following": 6,
-      "repositories": 63,
-      "organizations": 0
-    },
-    {
       "rank": 415,
-      "change": 1,
+      "change": 0,
       "login": "hantsy",
       "name": "Hantsy Bai",
       "location": "China",
@@ -5814,21 +5814,21 @@
     },
     {
       "rank": 416,
-      "change": 1,
+      "change": 0,
       "login": "coolnameismy",
       "name": "刘彦玮",
       "location": "hangzhou china",
       "company": "Alibaba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5010799?s=256&u=a439d55fb4060d498eb1aa6d60a00f24c2dd17fc&v=4",
       "createdAt": "2013-07-15T06:29:49Z",
-      "followers": 1403,
+      "followers": 1404,
       "following": 64,
       "repositories": 46,
       "organizations": 0
     },
     {
       "rank": 417,
-      "change": 1,
+      "change": 0,
       "login": "ilanyu",
       "name": "lanyu",
       "location": "China",
@@ -5842,21 +5842,7 @@
     },
     {
       "rank": 418,
-      "change": 1,
-      "login": "hengyunabc",
-      "name": "hengyunabc",
-      "location": "China",
-      "company": "Alibaba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1683936?s=256&u=9da3e8dc974f6b4d22e3128d97cdfa308a56fd51&v=4",
-      "createdAt": "2012-04-27T03:26:24Z",
-      "followers": 1397,
-      "following": 2,
-      "repositories": 123,
-      "organizations": 0
-    },
-    {
-      "rank": 419,
-      "change": 1,
+      "change": -1,
       "login": "ayangweb",
       "name": "ayangweb",
       "location": "Qinghai, China",
@@ -5869,8 +5855,8 @@
       "organizations": 2
     },
     {
-      "rank": 420,
-      "change": 1,
+      "rank": 419,
+      "change": -1,
       "login": "skyao",
       "name": "Sky Ao",
       "location": "Guangzhou, China",
@@ -5881,6 +5867,20 @@
       "following": 4,
       "repositories": 38,
       "organizations": 2
+    },
+    {
+      "rank": 420,
+      "change": 2,
+      "login": "hengyunabc",
+      "name": "hengyunabc",
+      "location": "China",
+      "company": "Alibaba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1683936?s=256&u=9da3e8dc974f6b4d22e3128d97cdfa308a56fd51&v=4",
+      "createdAt": "2012-04-27T03:26:24Z",
+      "followers": 1396,
+      "following": 2,
+      "repositories": 123,
+      "organizations": 0
     },
     {
       "rank": 421,
@@ -5898,7 +5898,7 @@
     },
     {
       "rank": 422,
-      "change": 2,
+      "change": 0,
       "login": "starkwang",
       "name": "Weijia Wang",
       "location": "Shenzhen, China",
@@ -5912,7 +5912,7 @@
     },
     {
       "rank": 423,
-      "change": 1,
+      "change": 0,
       "login": "MathFoundationRL",
       "name": "Shiyu Zhao",
       "location": "Hangzhou, China",
@@ -5926,7 +5926,7 @@
     },
     {
       "rank": 424,
-      "change": 1,
+      "change": 0,
       "login": "MustangYM",
       "name": "SixOne",
       "location": "GuiYang, China(广告位招租)",
@@ -5940,7 +5940,7 @@
     },
     {
       "rank": 425,
-      "change": 1,
+      "change": 0,
       "login": "zhanxiaokai",
       "name": "music-video-guide",
       "location": "Beijing China",
@@ -5954,7 +5954,7 @@
     },
     {
       "rank": 426,
-      "change": 1,
+      "change": 0,
       "login": "HanXiaoyang",
       "name": "寒小阳",
       "location": "Beijing, China",
@@ -5968,7 +5968,7 @@
     },
     {
       "rank": 427,
-      "change": 1,
+      "change": 0,
       "login": "EspressifApp",
       "name": null,
       "location": "Shanghai, China",
@@ -5982,7 +5982,7 @@
     },
     {
       "rank": 428,
-      "change": 1,
+      "change": 0,
       "login": "ConnersHua",
       "name": "Conners Hua",
       "location": "China",
@@ -6101,7 +6101,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/55726946?s=256&u=7abc37bed9c271f44720735c415aa4b12871aca8&v=4",
       "createdAt": "2019-09-24T03:14:02Z",
-      "followers": 1354,
+      "followers": 1355,
       "following": 0,
       "repositories": 38,
       "organizations": 0
@@ -6115,7 +6115,7 @@
       "company": "Alibaba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1162760?s=256&v=4",
       "createdAt": "2011-10-31T15:35:39Z",
-      "followers": 1345,
+      "followers": 1344,
       "following": 0,
       "repositories": 3,
       "organizations": 5
@@ -6129,9 +6129,9 @@
       "company": "@Kong",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3264292?s=256&v=4",
       "createdAt": "2013-01-14T10:57:34Z",
-      "followers": 1342,
+      "followers": 1343,
       "following": 46,
-      "repositories": 227,
+      "repositories": 228,
       "organizations": 11
     },
     {
@@ -6164,7 +6164,7 @@
     },
     {
       "rank": 441,
-      "change": -1,
+      "change": 0,
       "login": "coderyi",
       "name": "coderyi",
       "location": "Hangzhou, China",
@@ -6178,7 +6178,7 @@
     },
     {
       "rank": 442,
-      "change": 1,
+      "change": 0,
       "login": "pcqpcq",
       "name": "Joker",
       "location": "Fuzhou, China",
@@ -6192,7 +6192,7 @@
     },
     {
       "rank": 443,
-      "change": -1,
+      "change": 0,
       "login": "xiaochenwin",
       "name": "围巾哥萧尘",
       "location": "beijing,China",
@@ -6206,7 +6206,7 @@
     },
     {
       "rank": 444,
-      "change": 1,
+      "change": 0,
       "login": "xingrz",
       "name": "XiNGRZ",
       "location": "Shenzhen, China",
@@ -6297,7 +6297,7 @@
       "company": "aliyun",
       "avatarUrl": "https://avatars.githubusercontent.com/u/834743?s=256&v=4",
       "createdAt": "2011-06-07T09:41:07Z",
-      "followers": 1314,
+      "followers": 1312,
       "following": 15,
       "repositories": 31,
       "organizations": 3
@@ -6313,26 +6313,26 @@
       "createdAt": "2020-08-30T07:40:12Z",
       "followers": 1311,
       "following": 111,
-      "repositories": 107,
+      "repositories": 108,
       "organizations": 10
     },
     {
       "rank": 452,
-      "change": -1,
+      "change": 0,
       "login": "journey-ad",
       "name": "Jad",
       "location": "Shanghai, China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/16256221?s=256&u=137dbd7f9e5672eaa51d55ee2a736ee8810dc0ee&v=4",
       "createdAt": "2015-12-11T13:53:14Z",
-      "followers": 1309,
+      "followers": 1310,
       "following": 39,
       "repositories": 128,
       "organizations": 1
     },
     {
       "rank": 453,
-      "change": 1,
+      "change": 0,
       "login": "bigeagle",
       "name": "bigeagle",
       "location": "Beijing, China",
@@ -6381,7 +6381,7 @@
       "company": "alibaba.com",
       "avatarUrl": "https://avatars.githubusercontent.com/u/153753?s=256&v=4",
       "createdAt": "2009-11-16T03:41:08Z",
-      "followers": 1303,
+      "followers": 1302,
       "following": 24,
       "repositories": 63,
       "organizations": 2
@@ -6395,8 +6395,8 @@
       "company": "@ArkTicketTech @youbetdao",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8191686?s=256&u=bff1ccfddfed23e50be25aed0828704fc448a64f&v=4",
       "createdAt": "2014-07-17T13:35:14Z",
-      "followers": 1302,
-      "following": 733,
+      "followers": 1301,
+      "following": 735,
       "repositories": 218,
       "organizations": 7
     },
@@ -6472,7 +6472,7 @@
     },
     {
       "rank": 463,
-      "change": -1,
+      "change": 0,
       "login": "h2y",
       "name": "胡中元",
       "location": "China",
@@ -6486,7 +6486,7 @@
     },
     {
       "rank": 464,
-      "change": 1,
+      "change": 0,
       "login": "xiaoxian521",
       "name": "xiaoming",
       "location": "Xinyang City, Henan Province, China",
@@ -6584,21 +6584,21 @@
     },
     {
       "rank": 471,
-      "change": -3,
+      "change": 0,
       "login": "n0liu",
       "name": "Roland",
       "location": "beijing,china",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/44688300?s=256&u=0e3d7bb8ce32de5b93477f10fcc4a92a4ae31801&v=4",
       "createdAt": "2018-11-02T01:19:36Z",
-      "followers": 1267,
+      "followers": 1268,
       "following": 1820,
       "repositories": 104,
       "organizations": 0
     },
     {
       "rank": 472,
-      "change": 1,
+      "change": 0,
       "login": "reeze",
       "name": "Reeze Xia",
       "location": "Beijing, China",
@@ -6612,7 +6612,7 @@
     },
     {
       "rank": 473,
-      "change": 1,
+      "change": 0,
       "login": "jkpang",
       "name": "Fance Pang",
       "location": "Shenzhen, China",
@@ -6626,7 +6626,7 @@
     },
     {
       "rank": 474,
-      "change": 1,
+      "change": 0,
       "login": "ouuan",
       "name": "Yufan You",
       "location": "Beijing, China",
@@ -6663,7 +6663,7 @@
       "createdAt": "2015-02-03T12:15:24Z",
       "followers": 1256,
       "following": 178,
-      "repositories": 92,
+      "repositories": 93,
       "organizations": 2
     },
     {
@@ -6710,7 +6710,21 @@
     },
     {
       "rank": 480,
-      "change": 0,
+      "change": -1,
+      "login": "msnh2012",
+      "name": "msnh2012",
+      "location": "Beijing,China",
+      "company": "CASIA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17841334?s=256&u=843cf49f024e43b569283ef01ce244c6f34fc7f3&v=4",
+      "createdAt": "2016-03-15T02:17:48Z",
+      "followers": 1248,
+      "following": 3,
+      "repositories": 591,
+      "organizations": 0
+    },
+    {
+      "rank": 481,
+      "change": 1,
       "login": "githubwing",
       "name": "androidwing",
       "location": "guangzhou,China",
@@ -6723,36 +6737,8 @@
       "organizations": 0
     },
     {
-      "rank": 481,
-      "change": 0,
-      "login": "msnh2012",
-      "name": "msnh2012",
-      "location": "Beijing,China",
-      "company": "CASIA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17841334?s=256&u=843cf49f024e43b569283ef01ce244c6f34fc7f3&v=4",
-      "createdAt": "2016-03-15T02:17:48Z",
-      "followers": 1247,
-      "following": 3,
-      "repositories": 591,
-      "organizations": 0
-    },
-    {
       "rank": 482,
-      "change": 0,
-      "login": "sczyh30",
-      "name": "Eric Zhao",
-      "location": "Hangzhou, China",
-      "company": "@alibaba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/9434884?s=256&u=63ae80e8788ba48c8040062a39a943ffb40309f9&v=4",
-      "createdAt": "2014-10-28T16:01:26Z",
-      "followers": 1247,
-      "following": 3,
-      "repositories": 86,
-      "organizations": 4
-    },
-    {
-      "rank": 483,
-      "change": 0,
+      "change": -1,
       "login": "wnzhang",
       "name": "Weinan Zhang",
       "location": "Shanghai, China",
@@ -6763,6 +6749,20 @@
       "following": 0,
       "repositories": 30,
       "organizations": 1
+    },
+    {
+      "rank": 483,
+      "change": 1,
+      "login": "sczyh30",
+      "name": "Eric Zhao",
+      "location": "Hangzhou, China",
+      "company": "@alibaba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9434884?s=256&u=63ae80e8788ba48c8040062a39a943ffb40309f9&v=4",
+      "createdAt": "2014-10-28T16:01:26Z",
+      "followers": 1246,
+      "following": 3,
+      "repositories": 86,
+      "organizations": 4
     },
     {
       "rank": 484,
@@ -6815,7 +6815,7 @@
       "company": "@deepseek-ai",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33423008?s=256&u=5c3a108f02be6d1f490da45a461ff27d642b3b78&v=4",
       "createdAt": "2017-11-06T13:46:28Z",
-      "followers": 1229,
+      "followers": 1230,
       "following": 25,
       "repositories": 180,
       "organizations": 7
@@ -6829,7 +6829,7 @@
       "company": "@coding-and-typing",
       "avatarUrl": "https://avatars.githubusercontent.com/u/22363274?s=256&u=daa3405e66b1c6ac908bb46e558e2aa744388220&v=4",
       "createdAt": "2016-09-22T06:00:55Z",
-      "followers": 1227,
+      "followers": 1228,
       "following": 475,
       "repositories": 138,
       "organizations": 5
@@ -6850,30 +6850,30 @@
     },
     {
       "rank": 490,
-      "change": 0,
-      "login": "lightningMan",
-      "name": "the_flash",
-      "location": "ShangHai China ",
-      "company": "美团",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1680506?s=256&u=60254bc86e93e6ca87deeb27c677cf626dc8b26a&v=4",
-      "createdAt": "2012-04-26T02:27:05Z",
-      "followers": 1222,
-      "following": 5,
-      "repositories": 40,
-      "organizations": 1
-    },
-    {
-      "rank": 491,
-      "change": 0,
+      "change": -1,
       "login": "Freelander",
       "name": "高军 (GoJun)",
       "location": "Guangzhou, China",
       "company": "@GitHubDaily ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10611037?s=256&u=8ded359e20d37a75bba0d2e750aa792afbf5447d&v=4",
       "createdAt": "2015-01-20T08:27:44Z",
-      "followers": 1221,
+      "followers": 1222,
       "following": 121,
       "repositories": 51,
+      "organizations": 1
+    },
+    {
+      "rank": 491,
+      "change": 1,
+      "login": "lightningMan",
+      "name": "the_flash",
+      "location": "ShangHai China ",
+      "company": "美团",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1680506?s=256&u=60254bc86e93e6ca87deeb27c677cf626dc8b26a&v=4",
+      "createdAt": "2012-04-26T02:27:05Z",
+      "followers": 1221,
+      "following": 5,
+      "repositories": 40,
       "organizations": 1
     },
     {
@@ -6899,7 +6899,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/23165266?s=256&u=d73efe5e5d9b72498858a1f9201953e4de80aa50&v=4",
       "createdAt": "2016-10-31T09:08:55Z",
-      "followers": 1212,
+      "followers": 1210,
       "following": 58,
       "repositories": 57,
       "organizations": 0
@@ -6913,7 +6913,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/95485601?s=256&u=a8d780d2fca71e6b5b1bebfbd8f17baaddb8d049&v=4",
       "createdAt": "2021-12-03T13:52:29Z",
-      "followers": 1207,
+      "followers": 1208,
       "following": 0,
       "repositories": 43,
       "organizations": 0
@@ -6990,7 +6990,7 @@
     },
     {
       "rank": 500,
-      "change": -1,
+      "change": 0,
       "login": "xiaoluoboding",
       "name": "Robert Shaw",
       "location": "Dali, China",
@@ -7004,7 +7004,7 @@
     },
     {
       "rank": 501,
-      "change": 1,
+      "change": 0,
       "login": "weihuoya",
       "name": "zhang wei",
       "location": "China",
@@ -7032,7 +7032,7 @@
     },
     {
       "rank": 503,
-      "change": -1,
+      "change": 0,
       "login": "h2pl",
       "name": "程序员江湖",
       "location": "China",
@@ -7046,7 +7046,7 @@
     },
     {
       "rank": 504,
-      "change": 1,
+      "change": 0,
       "login": "pezy",
       "name": "peizhe.chen",
       "location": "Beijing, China",
@@ -7139,7 +7139,7 @@
       "createdAt": "2016-09-16T10:09:39Z",
       "followers": 1164,
       "following": 18,
-      "repositories": 118,
+      "repositories": 119,
       "organizations": 7
     },
     {
@@ -7207,7 +7207,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/17747326?s=256&u=5b4530ffd024c4d41e8b297e6b2166a834f75d7b&v=4",
       "createdAt": "2016-03-09T15:52:59Z",
-      "followers": 1152,
+      "followers": 1151,
       "following": 8,
       "repositories": 57,
       "organizations": 0
@@ -7228,7 +7228,7 @@
     },
     {
       "rank": 517,
-      "change": -1,
+      "change": 0,
       "login": "aa65535",
       "name": "Jian Chang",
       "location": "Beijing, China",
@@ -7242,16 +7242,16 @@
     },
     {
       "rank": 518,
-      "change": 1,
+      "change": 0,
       "login": "FranzKafkaYu",
       "name": "Yu FranzKafka",
       "location": "China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/38254177?s=256&u=abf42548a14c7eb401801966f023def3f14d57fa&v=4",
       "createdAt": "2018-04-10T14:27:18Z",
-      "followers": 1144,
+      "followers": 1143,
       "following": 86,
-      "repositories": 46,
+      "repositories": 47,
       "organizations": 0
     },
     {
@@ -7349,7 +7349,7 @@
       "createdAt": "2009-06-08T14:20:06Z",
       "followers": 1122,
       "following": 27,
-      "repositories": 155,
+      "repositories": 156,
       "organizations": 4
     },
     {
@@ -7382,7 +7382,7 @@
     },
     {
       "rank": 528,
-      "change": -1,
+      "change": 0,
       "login": "Urinx",
       "name": "Urinx",
       "location": "Wuhan, China",
@@ -7396,7 +7396,7 @@
     },
     {
       "rank": 529,
-      "change": 1,
+      "change": 0,
       "login": "mingcheng",
       "name": "明城",
       "location": "Hangzhou, Mainland China",
@@ -7466,7 +7466,7 @@
     },
     {
       "rank": 534,
-      "change": -1,
+      "change": 0,
       "login": "SocialSisterYi",
       "name": "社会易姐QwQ",
       "location": "Beijing,China",
@@ -7480,7 +7480,7 @@
     },
     {
       "rank": 535,
-      "change": 1,
+      "change": 0,
       "login": "mumuy",
       "name": "路人甲",
       "location": "Xiamen,China",
@@ -7508,7 +7508,7 @@
     },
     {
       "rank": 537,
-      "change": -3,
+      "change": 0,
       "login": "mcxtzhang",
       "name": "张旭童",
       "location": "Shanghai,China",
@@ -7522,7 +7522,7 @@
     },
     {
       "rank": 538,
-      "change": -1,
+      "change": 0,
       "login": "Kensuke-Hinata",
       "name": "ypcpy",
       "location": "Shenzhen, China",
@@ -7536,7 +7536,7 @@
     },
     {
       "rank": 539,
-      "change": 1,
+      "change": 0,
       "login": "wingjay",
       "name": "wingjay",
       "location": "Shanghai, China",
@@ -7550,7 +7550,7 @@
     },
     {
       "rank": 540,
-      "change": -1,
+      "change": 0,
       "login": "Creality3DPrinting",
       "name": "Shenzhen Creality 3D Technology Co., Ltd",
       "location": "Shenzhen, China",
@@ -7564,7 +7564,7 @@
     },
     {
       "rank": 541,
-      "change": 4,
+      "change": 0,
       "login": "mozillazg",
       "name": "Huang Huang",
       "location": "Beijing, China",
@@ -7620,21 +7620,21 @@
     },
     {
       "rank": 545,
-      "change": -1,
+      "change": 0,
       "login": "HuangCongQing",
       "name": "双愚",
       "location": "Beijing, China",
       "company": "UCAS Master",
       "avatarUrl": "https://avatars.githubusercontent.com/u/20675770?s=256&u=6e3e9bec6e89c475df29c152f093a4acba317f33&v=4",
       "createdAt": "2016-07-27T05:20:01Z",
-      "followers": 1094,
+      "followers": 1095,
       "following": 70,
       "repositories": 271,
       "organizations": 0
     },
     {
       "rank": 546,
-      "change": 1,
+      "change": 0,
       "login": "lining0806",
       "name": "宁哥",
       "location": "Tianjin, China",
@@ -7648,7 +7648,21 @@
     },
     {
       "rank": 547,
-      "change": 0,
+      "change": -1,
+      "login": "KCblama19",
+      "name": "Abraham K Blama",
+      "location": "Shanxi, China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/98319416?s=256&u=38e9aa91b7d7d8b22033dd1ccc6cafc5c8d96682&v=4",
+      "createdAt": "2022-01-24T11:11:19Z",
+      "followers": 1089,
+      "following": 1481,
+      "repositories": 46,
+      "organizations": 0
+    },
+    {
+      "rank": 548,
+      "change": 1,
       "login": "flyerhzm",
       "name": "Richard Huang",
       "location": "Shanghai, China",
@@ -7661,20 +7675,6 @@
       "organizations": 2
     },
     {
-      "rank": 548,
-      "change": 0,
-      "login": "KCblama19",
-      "name": "Abraham K Blama",
-      "location": "Shanxi, China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/98319416?s=256&u=cfa3f1f220b352398457790a1ba7ab35b257a233&v=4",
-      "createdAt": "2022-01-24T11:11:19Z",
-      "followers": 1083,
-      "following": 1481,
-      "repositories": 46,
-      "organizations": 0
-    },
-    {
       "rank": 549,
       "change": 0,
       "login": "unixzii",
@@ -7683,7 +7683,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/3109144?s=256&u=1ba3f12d53d97b3ce35ee6c999d84bd0fecbfa15&v=4",
       "createdAt": "2012-12-23T10:41:56Z",
-      "followers": 1078,
+      "followers": 1079,
       "following": 46,
       "repositories": 136,
       "organizations": 2
@@ -7732,7 +7732,21 @@
     },
     {
       "rank": 553,
-      "change": -1,
+      "change": -2,
+      "login": "9Michael-Cooley",
+      "name": "Jeff",
+      "location": "Guangdong, China",
+      "company": "RADICA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/243238181?s=256&u=1d3a896a1ce12d183584faa650c3baa64917109b&v=4",
+      "createdAt": "2025-11-11T00:09:32Z",
+      "followers": 1067,
+      "following": 857,
+      "repositories": 53,
+      "organizations": 0
+    },
+    {
+      "rank": 554,
+      "change": 1,
       "login": "chenyukang",
       "name": "Yukang",
       "location": "Shenzhen, China",
@@ -7745,7 +7759,7 @@
       "organizations": 2
     },
     {
-      "rank": 554,
+      "rank": 555,
       "change": 1,
       "login": "hawx1993",
       "name": "trigkit4",
@@ -7759,29 +7773,15 @@
       "organizations": 0
     },
     {
-      "rank": 555,
-      "change": -2,
-      "login": "9Michael-Cooley",
-      "name": "Jeff",
-      "location": "Guangdong, China",
-      "company": "RADICA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/243238181?s=256&u=1d3a896a1ce12d183584faa650c3baa64917109b&v=4",
-      "createdAt": "2025-11-11T00:09:32Z",
-      "followers": 1063,
-      "following": 857,
-      "repositories": 53,
-      "organizations": 0
-    },
-    {
       "rank": 556,
-      "change": 1,
+      "change": 0,
       "login": "cipchk",
       "name": "卡色",
       "location": "ShangHai, China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/2987467?s=256&v=4",
       "createdAt": "2012-12-07T08:07:21Z",
-      "followers": 1061,
+      "followers": 1062,
       "following": 26,
       "repositories": 112,
       "organizations": 3
@@ -7789,6 +7789,20 @@
     {
       "rank": 557,
       "change": -1,
+      "login": "YSGStudyHards",
+      "name": "追逐时光者",
+      "location": "ShenZhen,China",
+      "company": "DotNetGuide",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/35737263?s=256&u=96b661731a3d76d226d4f49293210c175966b557&v=4",
+      "createdAt": "2018-01-23T16:01:04Z",
+      "followers": 1062,
+      "following": 333,
+      "repositories": 110,
+      "organizations": 4
+    },
+    {
+      "rank": 558,
+      "change": 1,
       "login": "sequencer",
       "name": "Jiuyang Liu",
       "location": "Wuhan, China",
@@ -7797,22 +7811,8 @@
       "createdAt": "2013-10-28T04:57:56Z",
       "followers": 1061,
       "following": 226,
-      "repositories": 154,
+      "repositories": 155,
       "organizations": 3
-    },
-    {
-      "rank": 558,
-      "change": 2,
-      "login": "YSGStudyHards",
-      "name": "追逐时光者",
-      "location": "ShenZhen,China",
-      "company": "DotNetGuide",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/35737263?s=256&u=96b661731a3d76d226d4f49293210c175966b557&v=4",
-      "createdAt": "2018-01-23T16:01:04Z",
-      "followers": 1061,
-      "following": 333,
-      "repositories": 110,
-      "organizations": 4
     },
     {
       "rank": 559,
@@ -7844,7 +7844,21 @@
     },
     {
       "rank": 561,
-      "change": 0,
+      "change": -1,
+      "login": "BPI-SINOVOIP",
+      "name": "Banana Pi -BPI",
+      "location": "Shenzhen,China",
+      "company": "Sinovoip Co.,Limted",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12443020?s=256&u=56df24571f0fecd4a9c3468bb93a5043bbce1141&v=4",
+      "createdAt": "2015-05-14T09:36:40Z",
+      "followers": 1058,
+      "following": 338,
+      "repositories": 132,
+      "organizations": 0
+    },
+    {
+      "rank": 562,
+      "change": 1,
       "login": "triaquae",
       "name": null,
       "location": "Beijing, China",
@@ -7854,20 +7868,6 @@
       "followers": 1058,
       "following": 0,
       "repositories": 44,
-      "organizations": 0
-    },
-    {
-      "rank": 562,
-      "change": 0,
-      "login": "BPI-SINOVOIP",
-      "name": "Banana Pi -BPI",
-      "location": "Shenzhen,China",
-      "company": "Sinovoip Co.,Limted",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12443020?s=256&u=56df24571f0fecd4a9c3468bb93a5043bbce1141&v=4",
-      "createdAt": "2015-05-14T09:36:40Z",
-      "followers": 1057,
-      "following": 338,
-      "repositories": 132,
       "organizations": 0
     },
     {
@@ -7923,7 +7923,7 @@
       "createdAt": "2015-12-04T07:44:16Z",
       "followers": 1050,
       "following": 143,
-      "repositories": 177,
+      "repositories": 178,
       "organizations": 0
     },
     {
@@ -8089,7 +8089,7 @@
       "company": "China Construction Bank",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18079988?s=256&v=4",
       "createdAt": "2016-03-26T03:02:49Z",
-      "followers": 1028,
+      "followers": 1029,
       "following": 60,
       "repositories": 51,
       "organizations": 3
@@ -8124,7 +8124,21 @@
     },
     {
       "rank": 581,
-      "change": 0,
+      "change": -9,
+      "login": "DavidSunok",
+      "name": "Junhan Sun (孙俊涵)",
+      "location": "Hangzhou, China",
+      "company": "Zhejiang University",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/158988735?s=256&u=609edf0daa73b69229de80b47e2b6f2efb3c51ad&v=4",
+      "createdAt": "2024-02-05T04:57:07Z",
+      "followers": 1026,
+      "following": 26,
+      "repositories": 18,
+      "organizations": 0
+    },
+    {
+      "rank": 582,
+      "change": 1,
       "login": "jolestar",
       "name": "jolestar",
       "location": "China",
@@ -8137,8 +8151,8 @@
       "organizations": 1
     },
     {
-      "rank": 582,
-      "change": 0,
+      "rank": 583,
+      "change": 1,
       "login": "bh-lay",
       "name": "剧中人",
       "location": "Hefei China",
@@ -8151,8 +8165,8 @@
       "organizations": 2
     },
     {
-      "rank": 583,
-      "change": 0,
+      "rank": 584,
+      "change": 1,
       "login": "dongyuanxin",
       "name": "YuanXin",
       "location": "Hangzhou, China",
@@ -8165,8 +8179,8 @@
       "organizations": 3
     },
     {
-      "rank": 584,
-      "change": 0,
+      "rank": 585,
+      "change": 1,
       "login": "EryouHao",
       "name": "Zayn Hao",
       "location": "Beijing China",
@@ -8179,22 +8193,22 @@
       "organizations": 1
     },
     {
-      "rank": 585,
-      "change": 0,
+      "rank": 586,
+      "change": 1,
       "login": "Gracker",
       "name": "Jianwu Gao",
       "location": "China",
       "company": "Performance",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2181004?s=256&v=4",
       "createdAt": "2012-08-20T03:10:21Z",
-      "followers": 1020,
+      "followers": 1021,
       "following": 457,
       "repositories": 78,
       "organizations": 0
     },
     {
-      "rank": 586,
-      "change": 0,
+      "rank": 587,
+      "change": 1,
       "login": "coocood",
       "name": "Evan Zhou",
       "location": "Beijing, China",
@@ -8207,8 +8221,8 @@
       "organizations": 1
     },
     {
-      "rank": 587,
-      "change": 0,
+      "rank": 588,
+      "change": 1,
       "login": "xicilion",
       "name": "响马",
       "location": "Nanjing, China",
@@ -8221,8 +8235,8 @@
       "organizations": 6
     },
     {
-      "rank": 588,
-      "change": 0,
+      "rank": 589,
+      "change": 1,
       "login": "surunzi",
       "name": "RedHoodSu",
       "location": "Guangzhou, China",
@@ -8235,8 +8249,8 @@
       "organizations": 1
     },
     {
-      "rank": 589,
-      "change": 0,
+      "rank": 590,
+      "change": 1,
       "login": "D-clock",
       "name": "D_clock爱吃葱花",
       "location": "GuangZhou,China",
@@ -8249,22 +8263,8 @@
       "organizations": 1
     },
     {
-      "rank": 590,
-      "change": -24,
-      "login": "DavidSunok",
-      "name": "Junhan Sun (孙俊涵)",
-      "location": "Hangzhou, China",
-      "company": "Zhejiang University",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/158988735?s=256&u=609edf0daa73b69229de80b47e2b6f2efb3c51ad&v=4",
-      "createdAt": "2024-02-05T04:57:07Z",
-      "followers": 1007,
-      "following": 25,
-      "repositories": 18,
-      "organizations": 0
-    },
-    {
       "rank": 591,
-      "change": 1,
+      "change": 0,
       "login": "khotyn",
       "name": "Ting Huang",
       "location": "HangZhou, ZheJiang, China",
@@ -8278,7 +8278,7 @@
     },
     {
       "rank": 592,
-      "change": 1,
+      "change": 0,
       "login": "GeekZooStudio",
       "name": "GeekZooStudio Products",
       "location": "Beijing, China",
@@ -8306,7 +8306,7 @@
     },
     {
       "rank": 594,
-      "change": 2,
+      "change": 0,
       "login": "zhouguangming",
       "name": "zhouguangming",
       "location": "Shanghai China",
@@ -8320,7 +8320,7 @@
     },
     {
       "rank": 595,
-      "change": 1,
+      "change": 0,
       "login": "TommyLemon",
       "name": "TommyLemon",
       "location": "China",
@@ -8334,7 +8334,7 @@
     },
     {
       "rank": 596,
-      "change": 1,
+      "change": 0,
       "login": "stulzq",
       "name": "Zhiqiang Li",
       "location": "Chengdu,China",
@@ -8348,35 +8348,21 @@
     },
     {
       "rank": 597,
-      "change": 1,
+      "change": 0,
       "login": "EdisonTalk",
       "name": "Edison Zhou",
       "location": "Chengdu, China",
       "company": "Siemens",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12657758?s=256&u=4342ff596fbc03010d14879d985b10d45c84994c&v=4",
       "createdAt": "2015-05-29T09:50:44Z",
-      "followers": 995,
+      "followers": 996,
       "following": 29,
       "repositories": 39,
       "organizations": 0
     },
     {
       "rank": 598,
-      "change": 0,
-      "login": "aozhimin",
-      "name": "Alex Ao",
-      "location": "Shanghai, China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10015804?s=256&u=036c39562349fb3478c4a31be5b74d82ea4cf4a0&v=4",
-      "createdAt": "2014-12-01T02:28:13Z",
-      "followers": 994,
-      "following": 84,
-      "repositories": 87,
-      "organizations": 1
-    },
-    {
-      "rank": 599,
-      "change": 2,
+      "change": -1,
       "login": "eisneim",
       "name": "Eisneim Terry",
       "location": "Shenzhen China",
@@ -8389,8 +8375,22 @@
       "organizations": 1
     },
     {
-      "rank": 600,
+      "rank": 599,
       "change": 1,
+      "login": "aozhimin",
+      "name": "Alex Ao",
+      "location": "Shanghai, China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10015804?s=256&u=036c39562349fb3478c4a31be5b74d82ea4cf4a0&v=4",
+      "createdAt": "2014-12-01T02:28:13Z",
+      "followers": 993,
+      "following": 84,
+      "repositories": 87,
+      "organizations": 1
+    },
+    {
+      "rank": 600,
+      "change": 0,
       "login": "whxaxes",
       "name": "吖猩",
       "location": "Guangzhou, China",
@@ -8404,7 +8404,7 @@
     },
     {
       "rank": 601,
-      "change": 1,
+      "change": 0,
       "login": "We5ter",
       "name": "Wester",
       "location": "China",
@@ -8418,7 +8418,7 @@
     },
     {
       "rank": 602,
-      "change": 1,
+      "change": 0,
       "login": "chyroc",
       "name": "chyroc",
       "location": "China",
@@ -8432,7 +8432,7 @@
     },
     {
       "rank": 603,
-      "change": 1,
+      "change": 0,
       "login": "ezshine",
       "name": "大帅老猿",
       "location": "Beijing,China",
@@ -8446,7 +8446,7 @@
     },
     {
       "rank": 604,
-      "change": 1,
+      "change": 0,
       "login": "z-song",
       "name": "Song",
       "location": "Shanghai,China",
@@ -8460,7 +8460,7 @@
     },
     {
       "rank": 605,
-      "change": 1,
+      "change": 0,
       "login": "unix",
       "name": "witt",
       "location": "China Shanghai",
@@ -8474,6 +8474,20 @@
     },
     {
       "rank": 606,
+      "change": -1,
+      "login": "mzlogin",
+      "name": "Zhuang Ma",
+      "location": "Wuhan, China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1646590?s=256&u=e15bbd6268c887569542091cad27d13ea1e26df5&v=4",
+      "createdAt": "2012-04-16T01:34:26Z",
+      "followers": 986,
+      "following": 86,
+      "repositories": 86,
+      "organizations": 1
+    },
+    {
+      "rank": 607,
       "change": 1,
       "login": "sun0225SUN",
       "name": "Guoqi Sun",
@@ -8481,28 +8495,42 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/79169717?s=256&u=6ace5cf4b33ff309cfce41095251e643983f915b&v=4",
       "createdAt": "2021-02-16T20:20:40Z",
-      "followers": 987,
+      "followers": 985,
       "following": 177,
       "repositories": 27,
       "organizations": 0
     },
     {
-      "rank": 607,
-      "change": 1,
-      "login": "mzlogin",
-      "name": "Zhuang Ma",
-      "location": "Wuhan, China",
+      "rank": 608,
+      "change": -5,
+      "login": "fatbobman",
+      "name": "Fatbobman(东坡肘子)",
+      "location": "China",
       "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1646590?s=256&u=e15bbd6268c887569542091cad27d13ea1e26df5&v=4",
-      "createdAt": "2012-04-16T01:34:26Z",
-      "followers": 987,
-      "following": 86,
-      "repositories": 86,
-      "organizations": 1
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55673881?s=256&u=3628300bb29bbaca439f80c8ac4f3b3d5df3d2f3&v=4",
+      "createdAt": "2019-09-23T00:32:50Z",
+      "followers": 984,
+      "following": 20,
+      "repositories": 96,
+      "organizations": 0
     },
     {
-      "rank": 608,
-      "change": 1,
+      "rank": 609,
+      "change": -2,
+      "login": "0x5e",
+      "name": "gaosen",
+      "location": "China, Zhejiang, Hangzhou",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5144674?s=256&u=6b3f905aa96fa09225a63fc120807bec76ccbf90&v=4",
+      "createdAt": "2013-08-02T05:27:48Z",
+      "followers": 984,
+      "following": 127,
+      "repositories": 90,
+      "organizations": 0
+    },
+    {
+      "rank": 610,
+      "change": 2,
       "login": "halzhang",
       "name": "zhang",
       "location": "China,GuangZhou",
@@ -8515,8 +8543,8 @@
       "organizations": 0
     },
     {
-      "rank": 609,
-      "change": 1,
+      "rank": 611,
+      "change": 2,
       "login": "cloudsec",
       "name": "wzt",
       "location": "China",
@@ -8529,8 +8557,8 @@
       "organizations": 0
     },
     {
-      "rank": 610,
-      "change": 1,
+      "rank": 612,
+      "change": 2,
       "login": "Lum1104",
       "name": "Yuxiang Lin",
       "location": "Shenzhen, China",
@@ -8543,21 +8571,7 @@
       "organizations": 1
     },
     {
-      "rank": 611,
-      "change": 1,
-      "login": "0x5e",
-      "name": "gaosen",
-      "location": "China, Zhejiang, Hangzhou",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5144674?s=256&u=6b3f905aa96fa09225a63fc120807bec76ccbf90&v=4",
-      "createdAt": "2013-08-02T05:27:48Z",
-      "followers": 983,
-      "following": 127,
-      "repositories": 90,
-      "organizations": 0
-    },
-    {
-      "rank": 612,
+      "rank": 613,
       "change": 1,
       "login": "dathlin",
       "name": "Richard.Hu",
@@ -8571,29 +8585,15 @@
       "organizations": 0
     },
     {
-      "rank": 613,
-      "change": 1,
-      "login": "fatbobman",
-      "name": "Fatbobman(东坡肘子)",
-      "location": "China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55673881?s=256&u=3628300bb29bbaca439f80c8ac4f3b3d5df3d2f3&v=4",
-      "createdAt": "2019-09-23T00:32:50Z",
-      "followers": 982,
-      "following": 20,
-      "repositories": 96,
-      "organizations": 0
-    },
-    {
       "rank": 614,
-      "change": 1,
+      "change": 0,
       "login": "kiral",
       "name": "清英",
       "location": "china",
       "company": "ALIBABA",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3823960?s=256&v=4",
       "createdAt": "2013-03-10T14:18:27Z",
-      "followers": 982,
+      "followers": 980,
       "following": 14,
       "repositories": 8,
       "organizations": 2
@@ -8642,49 +8642,35 @@
     },
     {
       "rank": 618,
-      "change": 0,
-      "login": "abop",
-      "name": "Goofy",
-      "location": "Hangzhou, China",
-      "company": "weidian",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2064065?s=256&v=4",
-      "createdAt": "2012-07-30T09:25:52Z",
-      "followers": 978,
-      "following": 3,
-      "repositories": 38,
-      "organizations": 1
-    },
-    {
-      "rank": 619,
-      "change": 0,
-      "login": "qwqdanchun",
-      "name": "簞純",
-      "location": "China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48477028?s=256&u=b8af1762e7af449940bb11c44e5682d2bfa4e69d&v=4",
-      "createdAt": "2019-03-12T10:48:29Z",
-      "followers": 976,
-      "following": 74,
-      "repositories": 34,
-      "organizations": 0
-    },
-    {
-      "rank": 620,
-      "change": 0,
+      "change": -2,
       "login": "spacewander",
       "name": "罗泽轩",
       "location": "Canton,China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4161644?s=256&u=74582fe680edfb51564c621fcb6086a3fe1b49ea&v=4",
       "createdAt": "2013-04-15T14:28:50Z",
-      "followers": 976,
+      "followers": 977,
       "following": 25,
       "repositories": 246,
       "organizations": 3
     },
     {
-      "rank": 621,
-      "change": 0,
+      "rank": 619,
+      "change": 1,
+      "login": "abop",
+      "name": "Goofy",
+      "location": "Hangzhou, China",
+      "company": "weidian",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2064065?s=256&v=4",
+      "createdAt": "2012-07-30T09:25:52Z",
+      "followers": 976,
+      "following": 3,
+      "repositories": 38,
+      "organizations": 1
+    },
+    {
+      "rank": 620,
+      "change": -1,
       "login": "qingmei2",
       "name": "qingmei2",
       "location": "Chengdu, Sichuan, China",
@@ -8697,22 +8683,22 @@
       "organizations": 0
     },
     {
-      "rank": 622,
-      "change": 0,
-      "login": "netcan",
-      "name": "Netcan",
-      "location": "Shanghai, China",
-      "company": "HUAWEI TECHNOLOGIES CO., LTD.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11377070?s=256&u=a2c15d68fabc306aee2f5bb156dcd9b82aac7278&v=4",
-      "createdAt": "2015-03-08T15:32:08Z",
+      "rank": 621,
+      "change": 2,
+      "login": "qwqdanchun",
+      "name": "簞純",
+      "location": "China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48477028?s=256&u=b8af1762e7af449940bb11c44e5682d2bfa4e69d&v=4",
+      "createdAt": "2019-03-12T10:48:29Z",
       "followers": 975,
-      "following": 15,
-      "repositories": 83,
-      "organizations": 1
+      "following": 74,
+      "repositories": 34,
+      "organizations": 0
     },
     {
-      "rank": 623,
-      "change": 0,
+      "rank": 622,
+      "change": -1,
       "login": "nondanee",
       "name": "Nzix",
       "location": "Hangzhou, China",
@@ -8723,6 +8709,20 @@
       "following": 73,
       "repositories": 54,
       "organizations": 0
+    },
+    {
+      "rank": 623,
+      "change": 1,
+      "login": "netcan",
+      "name": "Netcan",
+      "location": "Shanghai, China",
+      "company": "HUAWEI TECHNOLOGIES CO., LTD.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11377070?s=256&u=a2c15d68fabc306aee2f5bb156dcd9b82aac7278&v=4",
+      "createdAt": "2015-03-08T15:32:08Z",
+      "followers": 973,
+      "following": 15,
+      "repositories": 83,
+      "organizations": 1
     },
     {
       "rank": 624,
@@ -8768,7 +8768,7 @@
     },
     {
       "rank": 627,
-      "change": -1,
+      "change": 0,
       "login": "eyounx",
       "name": "Yang Yu",
       "location": "Nanjing, China",
@@ -8782,21 +8782,21 @@
     },
     {
       "rank": 628,
-      "change": -1,
+      "change": 0,
       "login": "lifa123",
       "name": "muuk",
       "location": "china",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/16981248?s=256&u=1cef382e665c268d85f60fa9e864d2a5862b6575&v=4",
       "createdAt": "2016-01-31T02:05:31Z",
-      "followers": 968,
+      "followers": 967,
       "following": 16683,
       "repositories": 470,
       "organizations": 0
     },
     {
       "rank": 629,
-      "change": 2,
+      "change": 0,
       "login": "otakustay",
       "name": "Gray Zhang",
       "location": "Shanghai China",
@@ -8817,7 +8817,7 @@
       "company": "Peking University",
       "avatarUrl": "https://avatars.githubusercontent.com/u/36695271?s=256&u=c3d6afd856eabdc8fcf2d04b27385b30a82748e1&v=4",
       "createdAt": "2018-02-21T09:53:45Z",
-      "followers": 966,
+      "followers": 967,
       "following": 237,
       "repositories": 97,
       "organizations": 2
@@ -8852,7 +8852,21 @@
     },
     {
       "rank": 633,
-      "change": -1,
+      "change": -2,
+      "login": "youhunwl",
+      "name": "游魂",
+      "location": "Beijing,China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30980738?s=256&u=f91945c8e5e7545cc6fecb98ec49683927582292&v=4",
+      "createdAt": "2017-08-13T14:56:47Z",
+      "followers": 961,
+      "following": 27,
+      "repositories": 66,
+      "organizations": 0
+    },
+    {
+      "rank": 634,
+      "change": 1,
       "login": "Lienol",
       "name": "Li2nOnline",
       "location": "Macau. China",
@@ -8865,7 +8879,7 @@
       "organizations": 0
     },
     {
-      "rank": 634,
+      "rank": 635,
       "change": 1,
       "login": "materliu",
       "name": "刘炬光",
@@ -8877,20 +8891,6 @@
       "following": 80,
       "repositories": 99,
       "organizations": 2
-    },
-    {
-      "rank": 635,
-      "change": -3,
-      "login": "youhunwl",
-      "name": "游魂",
-      "location": "Beijing,China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30980738?s=256&u=f91945c8e5e7545cc6fecb98ec49683927582292&v=4",
-      "createdAt": "2017-08-13T14:56:47Z",
-      "followers": 954,
-      "following": 27,
-      "repositories": 66,
-      "organizations": 0
     },
     {
       "rank": 636,
@@ -8908,7 +8908,7 @@
     },
     {
       "rank": 637,
-      "change": 2,
+      "change": 0,
       "login": "ZhongTaoTian",
       "name": "维尼的小熊",
       "location": "BeiJing,China",
@@ -8922,7 +8922,7 @@
     },
     {
       "rank": 638,
-      "change": 1,
+      "change": 0,
       "login": "sfzhang15",
       "name": "Shifeng Zhang",
       "location": "Beijing, China",
@@ -8957,7 +8957,7 @@
       "company": "TIS Trinity Union",
       "avatarUrl": "https://avatars.githubusercontent.com/u/28978806?s=256&u=17e70098c3920438dbdbeed3b4c5726d51f4fa99&v=4",
       "createdAt": "2017-05-26T09:56:51Z",
-      "followers": 946,
+      "followers": 945,
       "following": 30,
       "repositories": 135,
       "organizations": 1
@@ -8978,7 +8978,7 @@
     },
     {
       "rank": 642,
-      "change": -1,
+      "change": 0,
       "login": "JackJiang2011",
       "name": "Jack Jiang",
       "location": "Suzhou, China",
@@ -8992,7 +8992,7 @@
     },
     {
       "rank": 643,
-      "change": 1,
+      "change": 0,
       "login": "septs",
       "name": "septs",
       "location": "China",
@@ -9090,21 +9090,7 @@
     },
     {
       "rank": 650,
-      "change": 0,
-      "login": "xjdrew",
-      "name": "xjdrew",
-      "location": "Guangzhou, China",
-      "company": "ejoy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1454565?s=256&u=ab75f3d278b8431ecf1ee1140aaf2c061768cd6f&v=4",
-      "createdAt": "2012-02-20T16:51:23Z",
-      "followers": 935,
-      "following": 30,
-      "repositories": 66,
-      "organizations": 0
-    },
-    {
-      "rank": 651,
-      "change": 0,
+      "change": -1,
       "login": "ryanhoo",
       "name": "Ryan Hoo",
       "location": "Shenzhen, China.",
@@ -9114,6 +9100,20 @@
       "followers": 935,
       "following": 162,
       "repositories": 57,
+      "organizations": 0
+    },
+    {
+      "rank": 651,
+      "change": 1,
+      "login": "xjdrew",
+      "name": "xjdrew",
+      "location": "Guangzhou, China",
+      "company": "ejoy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1454565?s=256&u=ab75f3d278b8431ecf1ee1140aaf2c061768cd6f&v=4",
+      "createdAt": "2012-02-20T16:51:23Z",
+      "followers": 934,
+      "following": 30,
+      "repositories": 66,
       "organizations": 0
     },
     {
@@ -9139,14 +9139,14 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/123616755?s=256&u=d78bbf94a778f70ad484c79212973eb3b59526c0&v=4",
       "createdAt": "2023-01-26T04:52:49Z",
-      "followers": 929,
+      "followers": 930,
       "following": 5515,
       "repositories": 4,
       "organizations": 0
     },
     {
       "rank": 654,
-      "change": -1,
+      "change": 0,
       "login": "luckybilly",
       "name": "齐翊(学义)",
       "location": "Hangzhou, China",
@@ -9160,7 +9160,7 @@
     },
     {
       "rank": 655,
-      "change": 1,
+      "change": 0,
       "login": "yjhjstz",
       "name": "Jianghua.yjh",
       "location": "Hangzhou, China",
@@ -9174,21 +9174,7 @@
     },
     {
       "rank": 656,
-      "change": 0,
-      "login": "wuhan005",
-      "name": "E99p1ant",
-      "location": "Shanghai, China",
-      "company": "Tencent Xuanwu Lab",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12731778?s=256&u=7146a6991682927de694700c16e74b3a81218121&v=4",
-      "createdAt": "2015-06-03T13:26:36Z",
-      "followers": 925,
-      "following": 163,
-      "repositories": 109,
-      "organizations": 8
-    },
-    {
-      "rank": 657,
-      "change": 0,
+      "change": -1,
       "login": "buqiyuan",
       "name": "bqy_fe",
       "location": "GuangZhou, China",
@@ -9201,8 +9187,8 @@
       "organizations": 7
     },
     {
-      "rank": 658,
-      "change": 0,
+      "rank": 657,
+      "change": -1,
       "login": "wengkai",
       "name": "Weng Kai",
       "location": "Hangzhou, CHINA",
@@ -9215,8 +9201,8 @@
       "organizations": 1
     },
     {
-      "rank": 659,
-      "change": 0,
+      "rank": 658,
+      "change": -1,
       "login": "pujiaxin33",
       "name": "暴走的鑫鑫",
       "location": "china,chengdu",
@@ -9227,6 +9213,20 @@
       "following": 71,
       "repositories": 63,
       "organizations": 0
+    },
+    {
+      "rank": 659,
+      "change": 3,
+      "login": "wuhan005",
+      "name": "E99p1ant",
+      "location": "Shanghai, China",
+      "company": "Tencent Xuanwu Lab",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12731778?s=256&u=7146a6991682927de694700c16e74b3a81218121&v=4",
+      "createdAt": "2015-06-03T13:26:36Z",
+      "followers": 923,
+      "following": 163,
+      "repositories": 109,
+      "organizations": 8
     },
     {
       "rank": 660,
@@ -9328,7 +9328,7 @@
     },
     {
       "rank": 667,
-      "change": -2,
+      "change": 0,
       "login": "fankes",
       "name": "Fankes yooni",
       "location": "China",
@@ -9342,7 +9342,7 @@
     },
     {
       "rank": 668,
-      "change": 1,
+      "change": 0,
       "login": "davyxu",
       "name": "Davy xu",
       "location": "Chengdu  Sichuan, China",
@@ -9356,7 +9356,7 @@
     },
     {
       "rank": 669,
-      "change": 1,
+      "change": 0,
       "login": "wondertrader",
       "name": "wondertrader",
       "location": "SH, China",
@@ -9412,7 +9412,7 @@
     },
     {
       "rank": 673,
-      "change": -1,
+      "change": 0,
       "login": "jenly1314",
       "name": "Jenly",
       "location": "China",
@@ -9426,7 +9426,7 @@
     },
     {
       "rank": 674,
-      "change": -1,
+      "change": 0,
       "login": "idealclover",
       "name": "idealclover",
       "location": "Beijing, China",
@@ -9440,7 +9440,7 @@
     },
     {
       "rank": 675,
-      "change": 2,
+      "change": 0,
       "login": "isnowfy",
       "name": "Rui Wang",
       "location": "China",
@@ -9552,21 +9552,7 @@
     },
     {
       "rank": 683,
-      "change": 0,
-      "login": "chaozh",
-      "name": "chaozh",
-      "location": "China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1067743?s=256&v=4",
-      "createdAt": "2011-09-21T11:42:51Z",
-      "followers": 892,
-      "following": 181,
-      "repositories": 35,
-      "organizations": 0
-    },
-    {
-      "rank": 684,
-      "change": 0,
+      "change": -1,
       "login": "wuxianlin",
       "name": "wuxianlin",
       "location": "China",
@@ -9579,22 +9565,22 @@
       "organizations": 2
     },
     {
-      "rank": 685,
-      "change": -1,
-      "login": "liguodongiot",
-      "name": "Jelly Lee",
-      "location": "Chengdu, China",
+      "rank": 684,
+      "change": 1,
+      "login": "chaozh",
+      "name": "chaozh",
+      "location": "China",
       "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13220186?s=256&u=fefc75817a091bc7c44f120a2b1899e962f9ebdb&v=4",
-      "createdAt": "2015-07-07T13:08:49Z",
-      "followers": 889,
-      "following": 14,
-      "repositories": 96,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1067743?s=256&v=4",
+      "createdAt": "2011-09-21T11:42:51Z",
+      "followers": 891,
+      "following": 181,
+      "repositories": 35,
       "organizations": 0
     },
     {
-      "rank": 686,
-      "change": 1,
+      "rank": 685,
+      "change": -1,
       "login": "ma6174",
       "name": "ma6174",
       "location": "Shanghai, China",
@@ -9605,6 +9591,20 @@
       "following": 621,
       "repositories": 92,
       "organizations": 1
+    },
+    {
+      "rank": 686,
+      "change": 1,
+      "login": "liguodongiot",
+      "name": "Jelly Lee",
+      "location": "Chengdu, China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13220186?s=256&u=fefc75817a091bc7c44f120a2b1899e962f9ebdb&v=4",
+      "createdAt": "2015-07-07T13:08:49Z",
+      "followers": 888,
+      "following": 14,
+      "repositories": 96,
+      "organizations": 0
     },
     {
       "rank": 687,
@@ -9636,7 +9636,7 @@
     },
     {
       "rank": 689,
-      "change": -1,
+      "change": 0,
       "login": "cpselvis",
       "name": "cpselvis",
       "location": "Shenzhen, China",
@@ -9650,7 +9650,7 @@
     },
     {
       "rank": 690,
-      "change": 1,
+      "change": 0,
       "login": "renkun-ken",
       "name": "Kun Ren",
       "location": "Shanghai, China",
@@ -9713,7 +9713,7 @@
       "company": "Nanjing University",
       "avatarUrl": "https://avatars.githubusercontent.com/u/34951714?s=256&u=475ff90eba1a33e5535b59198c20a8f357fc18ea&v=4",
       "createdAt": "2017-12-30T01:36:38Z",
-      "followers": 874,
+      "followers": 873,
       "following": 408,
       "repositories": 113,
       "organizations": 5
@@ -9727,7 +9727,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/22933931?s=256&u=a784a0975ebeedca9431919654848d2df93470c6&v=4",
       "createdAt": "2016-10-19T10:26:17Z",
-      "followers": 867,
+      "followers": 868,
       "following": 133,
       "repositories": 54,
       "organizations": 1
@@ -9741,14 +9741,14 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/35169745?s=256&u=fbfb9f3d786ec388b181571feef386c672dda533&v=4",
       "createdAt": "2018-01-06T13:39:28Z",
-      "followers": 866,
+      "followers": 865,
       "following": 46,
       "repositories": 51,
       "organizations": 1
     },
     {
       "rank": 697,
-      "change": -1,
+      "change": 0,
       "login": "MuYunyun",
       "name": null,
       "location": "Shanghai, China",
@@ -9762,7 +9762,7 @@
     },
     {
       "rank": 698,
-      "change": 1,
+      "change": 0,
       "login": "BeyondVincent",
       "name": "破船",
       "location": "Kunming, Yunnan, China",
@@ -9804,7 +9804,7 @@
     },
     {
       "rank": 701,
-      "change": -1,
+      "change": 0,
       "login": "qinyuhang",
       "name": "秦宇航",
       "location": "China",
@@ -9818,6 +9818,20 @@
     },
     {
       "rank": 702,
+      "change": -2,
+      "login": "cinit",
+      "name": "ACh Sulfate",
+      "location": "China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40174090?s=256&u=8ba69fbeaff0176076872fe98f517f1994f12669&v=4",
+      "createdAt": "2018-06-11T14:22:41Z",
+      "followers": 859,
+      "following": 79,
+      "repositories": 52,
+      "organizations": 4
+    },
+    {
+      "rank": 703,
       "change": 1,
       "login": "dreampiggy",
       "name": "DreamPiggy",
@@ -9831,8 +9845,8 @@
       "organizations": 1
     },
     {
-      "rank": 703,
-      "change": 0,
+      "rank": 704,
+      "change": 1,
       "login": "Leopoldthecoder",
       "name": "Yi Yang",
       "location": "Shanghai, China",
@@ -9845,22 +9859,8 @@
       "organizations": 2
     },
     {
-      "rank": 704,
-      "change": -1,
-      "login": "cinit",
-      "name": "ACh Sulfate",
-      "location": "China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40174090?s=256&u=8ba69fbeaff0176076872fe98f517f1994f12669&v=4",
-      "createdAt": "2018-06-11T14:22:41Z",
-      "followers": 858,
-      "following": 79,
-      "repositories": 52,
-      "organizations": 4
-    },
-    {
       "rank": 705,
-      "change": 1,
+      "change": 0,
       "login": "snowdream",
       "name": "snowdream",
       "location": "China",
@@ -9874,7 +9874,21 @@
     },
     {
       "rank": 706,
-      "change": 0,
+      "change": -3,
+      "login": "AlexStocks",
+      "name": "Xin.Zh",
+      "location": "Beijing, China",
+      "company": "@apache @dubbogo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7959374?s=256&u=afedd84f30d6a66e2c2c935d308fcfd805103fe5&v=4",
+      "createdAt": "2014-06-22T23:43:35Z",
+      "followers": 856,
+      "following": 2475,
+      "repositories": 94,
+      "organizations": 1
+    },
+    {
+      "rank": 707,
+      "change": 1,
       "login": "jamesge",
       "name": null,
       "location": "Shanghai, China",
@@ -9887,8 +9901,8 @@
       "organizations": 1
     },
     {
-      "rank": 707,
-      "change": 0,
+      "rank": 708,
+      "change": 1,
       "login": "lzxb",
       "name": "Hanson",
       "location": "Shenzhen, China",
@@ -9901,36 +9915,22 @@
       "organizations": 0
     },
     {
-      "rank": 708,
-      "change": 0,
+      "rank": 709,
+      "change": 1,
       "login": "xiaolongzuo",
       "name": "Xiaolong Zuo",
       "location": "Bei Jing in China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/5348137?s=256&u=1d5c392683107cd61d55a49b8d0d4b768cc0ef2e&v=4",
       "createdAt": "2013-08-30T16:31:08Z",
-      "followers": 854,
+      "followers": 853,
       "following": 0,
       "repositories": 31,
       "organizations": 1
     },
     {
-      "rank": 709,
-      "change": -1,
-      "login": "AlexStocks",
-      "name": "Xin.Zh",
-      "location": "Beijing, China",
-      "company": "@apache @dubbogo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7959374?s=256&u=afedd84f30d6a66e2c2c935d308fcfd805103fe5&v=4",
-      "createdAt": "2014-06-22T23:43:35Z",
-      "followers": 854,
-      "following": 2475,
-      "repositories": 95,
-      "organizations": 1
-    },
-    {
       "rank": 710,
-      "change": 1,
+      "change": 0,
       "login": "maomao1996",
       "name": "maomao",
       "location": "China",
@@ -9945,6 +9945,20 @@
     {
       "rank": 711,
       "change": -1,
+      "login": "ninehills",
+      "name": "Tao Yang",
+      "location": "Tianjin, China",
+      "company": "Nankai University",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/270298?s=256&v=4",
+      "createdAt": "2010-05-07T09:30:26Z",
+      "followers": 851,
+      "following": 17,
+      "repositories": 240,
+      "organizations": 0
+    },
+    {
+      "rank": 712,
+      "change": 1,
       "login": "ifzhang",
       "name": "Yifu Zhang",
       "location": "China",
@@ -9955,20 +9969,6 @@
       "following": 126,
       "repositories": 16,
       "organizations": 1
-    },
-    {
-      "rank": 712,
-      "change": 1,
-      "login": "ninehills",
-      "name": "Tao Yang",
-      "location": "Tianjin, China",
-      "company": "Nankai University",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/270298?s=256&v=4",
-      "createdAt": "2010-05-07T09:30:26Z",
-      "followers": 849,
-      "following": 17,
-      "repositories": 240,
-      "organizations": 0
     },
     {
       "rank": 713,
@@ -9986,21 +9986,21 @@
     },
     {
       "rank": 714,
-      "change": -1,
-      "login": "xianyi",
-      "name": "Zhang Xianyi",
-      "location": "Beijing, China",
-      "company": "PerfXLab",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/371600?s=256&v=4",
-      "createdAt": "2010-08-21T07:46:13Z",
+      "change": -2,
+      "login": "houzi3",
+      "name": "Jaeger",
+      "location": "Shanghai, China",
+      "company": "@itsCoder @Bytedance",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7184320?s=256&u=6381aff1d223ebe13602ccbb5ed151be6fc47e1d&v=4",
+      "createdAt": "2014-04-05T04:20:32Z",
       "followers": 848,
-      "following": 9,
-      "repositories": 39,
-      "organizations": 0
+      "following": 190,
+      "repositories": 33,
+      "organizations": 2
     },
     {
       "rank": 715,
-      "change": 1,
+      "change": 0,
       "login": "luzexi",
       "name": "陆泽西",
       "location": "China",
@@ -10014,21 +10014,21 @@
     },
     {
       "rank": 716,
-      "change": -1,
-      "login": "houzi3",
-      "name": "Jaeger",
-      "location": "Shanghai, China",
-      "company": "@itsCoder @Bytedance",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7184320?s=256&u=6381aff1d223ebe13602ccbb5ed151be6fc47e1d&v=4",
-      "createdAt": "2014-04-05T04:20:32Z",
-      "followers": 847,
-      "following": 190,
-      "repositories": 33,
-      "organizations": 2
+      "change": 2,
+      "login": "xianyi",
+      "name": "Zhang Xianyi",
+      "location": "Beijing, China",
+      "company": "PerfXLab",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/371600?s=256&v=4",
+      "createdAt": "2010-08-21T07:46:13Z",
+      "followers": 848,
+      "following": 9,
+      "repositories": 39,
+      "organizations": 0
     },
     {
       "rank": 717,
-      "change": 1,
+      "change": 0,
       "login": "DeveloperLx",
       "name": "DeveloperLx",
       "location": "Beijing, China.",
@@ -10051,7 +10051,7 @@
       "createdAt": "2015-01-01T10:08:15Z",
       "followers": 847,
       "following": 9,
-      "repositories": 579,
+      "repositories": 580,
       "organizations": 5
     },
     {
@@ -10077,35 +10077,35 @@
       "company": "Beijing Institute of Technology",
       "avatarUrl": "https://avatars.githubusercontent.com/u/19700579?s=256&u=6ed0e200eb9f7dd210c598916be0294e6247c32d&v=4",
       "createdAt": "2016-06-02T02:59:46Z",
-      "followers": 845,
+      "followers": 844,
       "following": 203,
       "repositories": 183,
       "organizations": 0
     },
     {
       "rank": 721,
-      "change": -1,
+      "change": 0,
       "login": "WangRongsheng",
       "name": null,
       "location": "ShenZhen,China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/55651568?s=256&u=4e1ffd65d943b3d02572d17cf82efcef2fb57fbf&v=4",
       "createdAt": "2019-09-22T08:55:07Z",
-      "followers": 842,
+      "followers": 841,
       "following": 261,
-      "repositories": 261,
+      "repositories": 262,
       "organizations": 0
     },
     {
       "rank": 722,
-      "change": 1,
+      "change": 0,
       "login": "wandergis",
       "name": "wandergis",
       "location": "Hangzhou,China",
       "company": "Alibaba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5799374?s=256&v=4",
       "createdAt": "2013-10-29T01:07:58Z",
-      "followers": 842,
+      "followers": 841,
       "following": 137,
       "repositories": 124,
       "organizations": 0
@@ -10210,7 +10210,21 @@
     },
     {
       "rank": 730,
-      "change": 0,
+      "change": -1,
+      "login": "kener",
+      "name": "linfeng",
+      "location": "china",
+      "company": "Alipay",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1711855?s=256&u=9afd1f9d65596fa732904b0303231cb088d8fdda&v=4",
+      "createdAt": "2012-05-07T02:01:28Z",
+      "followers": 829,
+      "following": 35,
+      "repositories": 14,
+      "organizations": 1
+    },
+    {
+      "rank": 731,
+      "change": 1,
       "login": "zhangguanzhang",
       "name": "zhangguanzhang",
       "location": "China",
@@ -10221,20 +10235,6 @@
       "following": 6,
       "repositories": 98,
       "organizations": 3
-    },
-    {
-      "rank": 731,
-      "change": 0,
-      "login": "kener",
-      "name": "linfeng",
-      "location": "china",
-      "company": "Alipay",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1711855?s=256&u=9afd1f9d65596fa732904b0303231cb088d8fdda&v=4",
-      "createdAt": "2012-05-07T02:01:28Z",
-      "followers": 828,
-      "following": 35,
-      "repositories": 14,
-      "organizations": 1
     },
     {
       "rank": 732,
@@ -10288,13 +10288,13 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/471934?s=256&u=b2a85788f12a7a89ad33effc0f9f844b188302f5&v=4",
       "createdAt": "2010-11-08T05:49:08Z",
       "followers": 822,
-      "following": 389,
+      "following": 390,
       "repositories": 56,
       "organizations": 2
     },
     {
       "rank": 736,
-      "change": -2,
+      "change": 0,
       "login": "chickenlj",
       "name": "Ken Liu",
       "location": "Hangzhou, China",
@@ -10308,7 +10308,7 @@
     },
     {
       "rank": 737,
-      "change": 1,
+      "change": 0,
       "login": "leohxj",
       "name": "Leo Hui",
       "location": "Nanjing, China",
@@ -10322,7 +10322,7 @@
     },
     {
       "rank": 738,
-      "change": 1,
+      "change": 0,
       "login": "zswang",
       "name": "王集鹄",
       "location": "Beijing,China",
@@ -10350,7 +10350,7 @@
     },
     {
       "rank": 740,
-      "change": -1,
+      "change": 0,
       "login": "wangbin579",
       "name": "Bin Wang",
       "location": "Beijing, China",
@@ -10364,7 +10364,7 @@
     },
     {
       "rank": 741,
-      "change": -1,
+      "change": 0,
       "login": "MiYogurt",
       "name": "Yugo",
       "location": "China",
@@ -10378,7 +10378,7 @@
     },
     {
       "rank": 742,
-      "change": 2,
+      "change": 0,
       "login": "avwo",
       "name": "avenwu",
       "location": "shenzhen, China",
@@ -10392,21 +10392,7 @@
     },
     {
       "rank": 743,
-      "change": 0,
-      "login": "vivian8725118",
-      "name": "Vivian",
-      "location": "Beijing,China",
-      "company": "TMTPost",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6382684?s=256&u=abc625150178e2313ba81337466dcb32d419a672&v=4",
-      "createdAt": "2014-01-12T15:06:24Z",
-      "followers": 812,
-      "following": 117,
-      "repositories": 361,
-      "organizations": 0
-    },
-    {
-      "rank": 744,
-      "change": 0,
+      "change": -1,
       "login": "tan-xu",
       "name": "Xu Tan (谭旭)",
       "location": "Beijing, China",
@@ -10416,6 +10402,20 @@
       "followers": 811,
       "following": 0,
       "repositories": 13,
+      "organizations": 0
+    },
+    {
+      "rank": 744,
+      "change": 1,
+      "login": "vivian8725118",
+      "name": "Vivian",
+      "location": "Beijing,China",
+      "company": "TMTPost",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6382684?s=256&u=abc625150178e2313ba81337466dcb32d419a672&v=4",
+      "createdAt": "2014-01-12T15:06:24Z",
+      "followers": 811,
+      "following": 117,
+      "repositories": 361,
       "organizations": 0
     },
     {
@@ -10525,7 +10525,7 @@
       "company": "ByteDance",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26049660?s=256&u=2252b64651629ba953139d461c0fd4658ed1706e&v=4",
       "createdAt": "2017-02-27T01:08:37Z",
-      "followers": 796,
+      "followers": 798,
       "following": 2581,
       "repositories": 39,
       "organizations": 1
@@ -10574,7 +10574,21 @@
     },
     {
       "rank": 756,
-      "change": 0,
+      "change": -9,
+      "login": "zhukunpenglinyutong",
+      "name": "朱昆鹏",
+      "location": "Beijing China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31264015?s=256&u=8cd667982508119e6f63627bae035775afc3a18f&v=4",
+      "createdAt": "2017-08-23T01:57:50Z",
+      "followers": 791,
+      "following": 59,
+      "repositories": 92,
+      "organizations": 0
+    },
+    {
+      "rank": 757,
+      "change": 1,
       "login": "yrom",
       "name": "Yrom Wang",
       "location": "China",
@@ -10587,8 +10601,8 @@
       "organizations": 1
     },
     {
-      "rank": 757,
-      "change": 0,
+      "rank": 758,
+      "change": 1,
       "login": "idootop",
       "name": "Del Wang",
       "location": "Beijing, China",
@@ -10601,8 +10615,22 @@
       "organizations": 1
     },
     {
-      "rank": 758,
+      "rank": 759,
       "change": 0,
+      "login": "TIGERB",
+      "name": "施展",
+      "location": "Beijing,China",
+      "company": "Xiaomi Corp",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12149373?s=256&u=4d06ff6ef24b8774301a74ad5e85f9be504fa204&v=4",
+      "createdAt": "2015-04-28T07:36:27Z",
+      "followers": 786,
+      "following": 262,
+      "repositories": 15,
+      "organizations": 2
+    },
+    {
+      "rank": 760,
+      "change": 2,
       "login": "motianhuo",
       "name": "Allen Juns ",
       "location": "Beijing, China",
@@ -10615,22 +10643,8 @@
       "organizations": 0
     },
     {
-      "rank": 759,
-      "change": 0,
-      "login": "TIGERB",
-      "name": "施展",
-      "location": "Beijing,China",
-      "company": "Xiaomi Corp",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12149373?s=256&u=4d06ff6ef24b8774301a74ad5e85f9be504fa204&v=4",
-      "createdAt": "2015-04-28T07:36:27Z",
-      "followers": 785,
-      "following": 262,
-      "repositories": 15,
-      "organizations": 2
-    },
-    {
-      "rank": 760,
-      "change": 0,
+      "rank": 761,
+      "change": 1,
       "login": "hongru",
       "name": "岑安",
       "location": "HangZhou China",
@@ -10643,8 +10657,8 @@
       "organizations": 0
     },
     {
-      "rank": 761,
-      "change": 0,
+      "rank": 762,
+      "change": 1,
       "login": "youlookwhat",
       "name": "景彬",
       "location": "Wuhan China",
@@ -10657,8 +10671,8 @@
       "organizations": 1
     },
     {
-      "rank": 762,
-      "change": 0,
+      "rank": 763,
+      "change": 1,
       "login": "X1r0z",
       "name": "X1r0z",
       "location": "Hangzhou, China",
@@ -10671,8 +10685,8 @@
       "organizations": 1
     },
     {
-      "rank": 763,
-      "change": 0,
+      "rank": 764,
+      "change": 1,
       "login": "zq2599",
       "name": "程序员欣宸",
       "location": "Shenzhen,China",
@@ -10685,8 +10699,8 @@
       "organizations": 0
     },
     {
-      "rank": 764,
-      "change": 0,
+      "rank": 765,
+      "change": 1,
       "login": "tinyfool",
       "name": "HaoPeiqiang",
       "location": "Shanghai,China",
@@ -10696,20 +10710,6 @@
       "followers": 780,
       "following": 9,
       "repositories": 43,
-      "organizations": 0
-    },
-    {
-      "rank": 765,
-      "change": 0,
-      "login": "zhukunpenglinyutong",
-      "name": "朱昆鹏",
-      "location": "Beijing China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31264015?s=256&u=8cd667982508119e6f63627bae035775afc3a18f&v=4",
-      "createdAt": "2017-08-23T01:57:50Z",
-      "followers": 780,
-      "following": 59,
-      "repositories": 92,
       "organizations": 0
     },
     {
@@ -10728,7 +10728,21 @@
     },
     {
       "rank": 767,
-      "change": 0,
+      "change": -2,
+      "login": "zhensherlock",
+      "name": "MichaelSun",
+      "location": "Suzhou, China",
+      "company": "HuaYi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3541162?s=256&u=f1fab7fd1c062148b15e8dc2bbdecfd834e7d2c1&v=4",
+      "createdAt": "2013-02-12T11:40:41Z",
+      "followers": 777,
+      "following": 739,
+      "repositories": 48,
+      "organizations": 6
+    },
+    {
+      "rank": 768,
+      "change": 1,
       "login": "INotGreen",
       "name": "NoGreen",
       "location": "Hong Kong, China",
@@ -10741,8 +10755,8 @@
       "organizations": 0
     },
     {
-      "rank": 768,
-      "change": 0,
+      "rank": 769,
+      "change": 1,
       "login": "zsxsoft",
       "name": "zsx",
       "location": "Fujian, China",
@@ -10755,36 +10769,8 @@
       "organizations": 1
     },
     {
-      "rank": 769,
-      "change": -4,
-      "login": "zhensherlock",
-      "name": "MichaelSun",
-      "location": "Suzhou, China",
-      "company": "HuaYi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3541162?s=256&u=f1fab7fd1c062148b15e8dc2bbdecfd834e7d2c1&v=4",
-      "createdAt": "2013-02-12T11:40:41Z",
-      "followers": 775,
-      "following": 740,
-      "repositories": 48,
-      "organizations": 6
-    },
-    {
       "rank": 770,
-      "change": 1,
-      "login": "Doragd",
-      "name": "Gordon Lee",
-      "location": "Shanghai, China",
-      "company": "ByteDance",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26213546?s=256&u=93ca44ffa3f7ba00ad1a5307a2770accd78305c4&v=4",
-      "createdAt": "2017-03-06T04:42:37Z",
-      "followers": 775,
-      "following": 436,
-      "repositories": 83,
-      "organizations": 0
-    },
-    {
-      "rank": 771,
-      "change": 1,
+      "change": -1,
       "login": "qiankanglai",
       "name": "Kanglai Qian",
       "location": "Shanghai, China",
@@ -10797,8 +10783,8 @@
       "organizations": 0
     },
     {
-      "rank": 772,
-      "change": 1,
+      "rank": 771,
+      "change": -1,
       "login": "AspirinCode",
       "name": "Jianmin Wang",
       "location": "中国(China)",
@@ -10811,8 +10797,22 @@
       "organizations": 0
     },
     {
+      "rank": 772,
+      "change": 2,
+      "login": "Doragd",
+      "name": "Gordon Lee",
+      "location": "Shanghai, China",
+      "company": "ByteDance",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26213546?s=256&u=93ca44ffa3f7ba00ad1a5307a2770accd78305c4&v=4",
+      "createdAt": "2017-03-06T04:42:37Z",
+      "followers": 774,
+      "following": 436,
+      "repositories": 83,
+      "organizations": 0
+    },
+    {
       "rank": 773,
-      "change": 1,
+      "change": 0,
       "login": "Wh0ale",
       "name": null,
       "location": "China",
@@ -10854,7 +10854,7 @@
     },
     {
       "rank": 776,
-      "change": -1,
+      "change": 0,
       "login": "Yikun",
       "name": "Yikun Jiang",
       "location": "Xi'an, China",
@@ -10868,6 +10868,20 @@
     },
     {
       "rank": 777,
+      "change": -1,
+      "login": "ybdt",
+      "name": "ybdt",
+      "location": "China",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65813455?s=256&u=ced5717fb886825dbc73928312dce8a4d80b0ba9&v=4",
+      "createdAt": "2020-05-23T11:35:46Z",
+      "followers": 765,
+      "following": 308,
+      "repositories": 27,
+      "organizations": 0
+    },
+    {
+      "rank": 778,
       "change": 1,
       "login": "TartaricAcid",
       "name": "tartaric_acid",
@@ -10879,20 +10893,6 @@
       "following": 86,
       "repositories": 303,
       "organizations": 1
-    },
-    {
-      "rank": 778,
-      "change": 0,
-      "login": "ybdt",
-      "name": "ybdt",
-      "location": "China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/65813455?s=256&u=ced5717fb886825dbc73928312dce8a4d80b0ba9&v=4",
-      "createdAt": "2020-05-23T11:35:46Z",
-      "followers": 764,
-      "following": 308,
-      "repositories": 27,
-      "organizations": 0
     },
     {
       "rank": 779,
@@ -10910,7 +10910,7 @@
     },
     {
       "rank": 780,
-      "change": -1,
+      "change": 0,
       "login": "ArthurChiao",
       "name": "Arthur",
       "location": "Shanghai, China",
@@ -10924,7 +10924,7 @@
     },
     {
       "rank": 781,
-      "change": 1,
+      "change": 0,
       "login": "ltebean",
       "name": "Leo",
       "location": "Shanghai, China",
@@ -10987,7 +10987,7 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/1288038?s=256&u=3995c34890ebb4e5bdf77b55e5e229827aac0109&v=4",
       "createdAt": "2011-12-27T11:17:41Z",
-      "followers": 751,
+      "followers": 750,
       "following": 18,
       "repositories": 162,
       "organizations": 0
@@ -11008,21 +11008,7 @@
     },
     {
       "rank": 787,
-      "change": 0,
-      "login": "jasl",
-      "name": "Jun Jiang",
-      "location": "Beijing, China",
-      "company": "@jasl-lab  ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1024162?s=256&u=7443111f3ec1e524d7cb892e67f2c68dd128f6fc&v=4",
-      "createdAt": "2011-09-03T17:14:24Z",
-      "followers": 750,
-      "following": 142,
-      "repositories": 256,
-      "organizations": 8
-    },
-    {
-      "rank": 788,
-      "change": 0,
+      "change": -1,
       "login": "henryyan",
       "name": "Henry Yan",
       "location": "HangZhou China",
@@ -11035,22 +11021,36 @@
       "organizations": 0
     },
     {
-      "rank": 789,
-      "change": 0,
-      "login": "twose",
-      "name": "twosee",
-      "location": "China",
+      "rank": 788,
+      "change": -4,
+      "login": "chunmingwang",
+      "name": "Cm Wang",
+      "location": "Foshan City, Guangdong, China",
       "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25978241?s=256&u=fbc8cecf1b973c1500c4acc9ba84d3182f2ab9af&v=4",
-      "createdAt": "2017-02-23T09:54:08Z",
-      "followers": 746,
-      "following": 27,
-      "repositories": 52,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/35757455?s=256&v=4",
+      "createdAt": "2018-01-24T06:20:26Z",
+      "followers": 749,
+      "following": 899,
+      "repositories": 152,
+      "organizations": 0
+    },
+    {
+      "rank": 789,
+      "change": 2,
+      "login": "jasl",
+      "name": "Jun Jiang",
+      "location": "Beijing, China",
+      "company": "@jasl-lab  ",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1024162?s=256&u=7443111f3ec1e524d7cb892e67f2c68dd128f6fc&v=4",
+      "createdAt": "2011-09-03T17:14:24Z",
+      "followers": 749,
+      "following": 142,
+      "repositories": 256,
       "organizations": 8
     },
     {
       "rank": 790,
-      "change": -1,
+      "change": 0,
       "login": "cyyself",
       "name": "Yangyu Chen",
       "location": "(Beijing|Chongqing|Xiamen), China",
@@ -11064,35 +11064,21 @@
     },
     {
       "rank": 791,
-      "change": 1,
-      "login": "mozhu1024",
-      "name": "陌竹",
+      "change": 2,
+      "login": "twose",
+      "name": "twosee",
       "location": "China",
-      "company": "virzz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15978207?s=256&u=f619ccd8e1138f4909eaa6d9666e0bb329bdee71&v=4",
-      "createdAt": "2015-11-23T09:36:16Z",
-      "followers": 744,
-      "following": 173,
-      "repositories": 66,
-      "organizations": 4
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25978241?s=256&u=fbc8cecf1b973c1500c4acc9ba84d3182f2ab9af&v=4",
+      "createdAt": "2017-02-23T09:54:08Z",
+      "followers": 745,
+      "following": 27,
+      "repositories": 52,
+      "organizations": 8
     },
     {
       "rank": 792,
-      "change": -4,
-      "login": "chunmingwang",
-      "name": "Cm Wang",
-      "location": "Foshan City, Guangdong, China",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/35757455?s=256&v=4",
-      "createdAt": "2018-01-24T06:20:26Z",
-      "followers": 743,
-      "following": 890,
-      "repositories": 152,
-      "organizations": 0
-    },
-    {
-      "rank": 793,
-      "change": 1,
+      "change": -1,
       "login": "iwillwen",
       "name": "Will Wen Gunn",
       "location": "Guangzhou,China",
@@ -11105,8 +11091,8 @@
       "organizations": 1
     },
     {
-      "rank": 794,
-      "change": 1,
+      "rank": 793,
+      "change": -1,
       "login": "gdut-yy",
       "name": "张逸扬",
       "location": "Shenzhen, China",
@@ -11119,8 +11105,22 @@
       "organizations": 0
     },
     {
+      "rank": 794,
+      "change": 3,
+      "login": "mozhu1024",
+      "name": "陌竹",
+      "location": "China",
+      "company": "virzz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15978207?s=256&u=f619ccd8e1138f4909eaa6d9666e0bb329bdee71&v=4",
+      "createdAt": "2015-11-23T09:36:16Z",
+      "followers": 742,
+      "following": 173,
+      "repositories": 66,
+      "organizations": 4
+    },
+    {
       "rank": 795,
-      "change": 1,
+      "change": 0,
       "login": "xcanwin",
       "name": "未知可行",
       "location": "China",
@@ -11134,7 +11134,7 @@
     },
     {
       "rank": 796,
-      "change": -2,
+      "change": 0,
       "login": "SiriusNEO",
       "name": "Chaofan Lin",
       "location": "Beijing, China",
@@ -11148,7 +11148,7 @@
     },
     {
       "rank": 797,
-      "change": 2,
+      "change": 0,
       "login": "wang-bin",
       "name": "WangBin",
       "location": "China",
@@ -11162,7 +11162,7 @@
     },
     {
       "rank": 798,
-      "change": 1,
+      "change": 0,
       "login": "quininer",
       "name": "quininer",
       "location": "China",
@@ -11204,7 +11204,7 @@
     },
     {
       "rank": 801,
-      "change": -1,
+      "change": 0,
       "login": "Chen-Xieyuanli",
       "name": "Xieyuanli Chen",
       "location": "Changsha, China",
@@ -11218,7 +11218,7 @@
     },
     {
       "rank": 802,
-      "change": 1,
+      "change": 0,
       "login": "simaQ",
       "name": "Jack Chang",
       "location": "Hangzhou, China",
@@ -11260,7 +11260,21 @@
     },
     {
       "rank": 805,
-      "change": 0,
+      "change": 196,
+      "login": "zhangqianhui",
+      "name": "Jichao Zhang",
+      "location": "China",
+      "company": "Ocean University of China",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7938702?s=256&u=bcd5b9ab1348cefd36940b3b729f21674d2b7e70&v=4",
+      "createdAt": "2014-06-20T01:14:14Z",
+      "followers": 728,
+      "following": 96,
+      "repositories": 105,
+      "organizations": 0
+    },
+    {
+      "rank": 806,
+      "change": 1,
       "login": "nightire",
       "name": "余凡",
       "location": "Guiyang, China",
@@ -11273,8 +11287,8 @@
       "organizations": 2
     },
     {
-      "rank": 806,
-      "change": 0,
+      "rank": 807,
+      "change": 1,
       "login": "zixun",
       "name": "陈奕龙(子循)",
       "location": "Hangzhou,ZheJiang,China",
@@ -11287,8 +11301,8 @@
       "organizations": 0
     },
     {
-      "rank": 807,
-      "change": 0,
+      "rank": 808,
+      "change": 1,
       "login": "daohu527",
       "name": "zero",
       "location": "China,shenzhen",
@@ -11301,8 +11315,8 @@
       "organizations": 1
     },
     {
-      "rank": 808,
-      "change": 0,
+      "rank": 809,
+      "change": 1,
       "login": "riba2534",
       "name": "riba2534",
       "location": "Beijing, China",
@@ -11315,8 +11329,8 @@
       "organizations": 0
     },
     {
-      "rank": 809,
-      "change": -1,
+      "rank": 810,
+      "change": 1,
       "login": "kejinlu",
       "name": "Luke",
       "location": "Hangzhou, China",
@@ -11329,7 +11343,7 @@
       "organizations": 0
     },
     {
-      "rank": 810,
+      "rank": 811,
       "change": 1,
       "login": "bg5sbk",
       "name": "达达",
@@ -11343,8 +11357,8 @@
       "organizations": 0
     },
     {
-      "rank": 811,
-      "change": 0,
+      "rank": 812,
+      "change": 1,
       "login": "huanghongxun",
       "name": "Yuhui Huang",
       "location": "Guangzhou, Guangdong, China",
@@ -11357,8 +11371,8 @@
       "organizations": 0
     },
     {
-      "rank": 812,
-      "change": 0,
+      "rank": 813,
+      "change": 1,
       "login": "ZbyLGsc",
       "name": "Boyu Zhou",
       "location": "Sun Yat-sen University, China",
@@ -11371,8 +11385,8 @@
       "organizations": 0
     },
     {
-      "rank": 813,
-      "change": 0,
+      "rank": 814,
+      "change": 1,
       "login": "XVilka",
       "name": "Anton Kochkov",
       "location": "China, Shanghai",
@@ -11385,8 +11399,8 @@
       "organizations": 2
     },
     {
-      "rank": 814,
-      "change": 0,
+      "rank": 815,
+      "change": 1,
       "login": "lw-lin",
       "name": "Liwei Lin",
       "location": "Beijing, China",
@@ -11399,22 +11413,22 @@
       "organizations": 0
     },
     {
-      "rank": 815,
-      "change": 0,
+      "rank": 816,
+      "change": 1,
       "login": "cpuimage",
       "name": "gaozhihan",
       "location": "HangZhou, China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/25237152?s=256&u=7b0878bbf9bf65b393e437b75b004fb746a0716e&v=4",
       "createdAt": "2017-01-20T01:53:52Z",
-      "followers": 715,
+      "followers": 714,
       "following": 54,
       "repositories": 99,
       "organizations": 0
     },
     {
-      "rank": 816,
-      "change": 0,
+      "rank": 817,
+      "change": 1,
       "login": "Frank-Zhu",
       "name": "Frank-Zhu",
       "location": "Shanghai China",
@@ -11427,22 +11441,22 @@
       "organizations": 0
     },
     {
-      "rank": 817,
-      "change": 0,
+      "rank": 818,
+      "change": 1,
       "login": "Ackites",
       "name": "Antkites",
       "location": "China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/91859281?s=256&u=634717ef5a5ed14480519880bd83599aad90e37c&v=4",
       "createdAt": "2021-10-04T02:06:30Z",
-      "followers": 713,
+      "followers": 714,
       "following": 8,
       "repositories": 5,
       "organizations": 0
     },
     {
-      "rank": 818,
-      "change": 0,
+      "rank": 819,
+      "change": 1,
       "login": "oovm",
       "name": "SasakiSaki",
       "location": "Shanghai China",
@@ -11455,8 +11469,8 @@
       "organizations": 13
     },
     {
-      "rank": 819,
-      "change": 0,
+      "rank": 820,
+      "change": 1,
       "login": "Baiyuetribe",
       "name": "佰阅",
       "location": "China",
@@ -11469,8 +11483,8 @@
       "organizations": 0
     },
     {
-      "rank": 820,
-      "change": 0,
+      "rank": 821,
+      "change": 1,
       "login": "Damao",
       "name": "bigCat",
       "location": "Shenzhen, China",
@@ -11483,8 +11497,8 @@
       "organizations": 3
     },
     {
-      "rank": 821,
-      "change": 0,
+      "rank": 822,
+      "change": 1,
       "login": "Alfred1984",
       "name": "Alfred数据室",
       "location": "Guangzhou, China",
@@ -11494,20 +11508,6 @@
       "followers": 705,
       "following": 3,
       "repositories": 6,
-      "organizations": 0
-    },
-    {
-      "rank": 822,
-      "change": 0,
-      "login": "rpplusplus",
-      "name": "Xiaoxuan Tang",
-      "location": "Beijing, China",
-      "company": "GiftTalk Inc.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1753142?s=256&u=5e21a292d0d96fa955f6e4e7fa97b341f0665373&v=4",
-      "createdAt": "2012-05-18T17:49:09Z",
-      "followers": 705,
-      "following": 37,
-      "repositories": 44,
       "organizations": 0
     },
     {
@@ -11526,7 +11526,7 @@
     },
     {
       "rank": 824,
-      "change": -1,
+      "change": 0,
       "login": "pangudashu",
       "name": "盘古大叔",
       "location": "Beijing of China",
@@ -11540,7 +11540,7 @@
     },
     {
       "rank": 825,
-      "change": -1,
+      "change": 0,
       "login": "sdbds",
       "name": "Qing Long",
       "location": "China",
@@ -11554,7 +11554,7 @@
     },
     {
       "rank": 826,
-      "change": -1,
+      "change": 0,
       "login": "wwh1004",
       "name": "wwh1004",
       "location": "China",
@@ -11568,7 +11568,7 @@
     },
     {
       "rank": 827,
-      "change": 3,
+      "change": 0,
       "login": "giscafer",
       "name": "Nicky Lao",
       "location": "GuangZhou China",
@@ -11582,7 +11582,21 @@
     },
     {
       "rank": 828,
-      "change": 0,
+      "change": 6,
+      "login": "rpplusplus",
+      "name": "Xiaoxuan Tang",
+      "location": "Beijing, China",
+      "company": "GiftTalk Inc.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1753142?s=256&u=5e21a292d0d96fa955f6e4e7fa97b341f0665373&v=4",
+      "createdAt": "2012-05-18T17:49:09Z",
+      "followers": 703,
+      "following": 37,
+      "repositories": 44,
+      "organizations": 0
+    },
+    {
+      "rank": 829,
+      "change": 1,
       "login": "adlered",
       "name": "陈辉",
       "location": "Beijing, China",
@@ -11595,8 +11609,8 @@
       "organizations": 8
     },
     {
-      "rank": 829,
-      "change": 0,
+      "rank": 830,
+      "change": 1,
       "login": "fanpei91",
       "name": "FAN PEI",
       "location": "China, Chengdu",
@@ -11609,8 +11623,8 @@
       "organizations": 0
     },
     {
-      "rank": 830,
-      "change": -1,
+      "rank": 831,
+      "change": 1,
       "login": "etheranl",
       "name": "Ran",
       "location": "Beijing,China",
@@ -11623,8 +11637,8 @@
       "organizations": 0
     },
     {
-      "rank": 831,
-      "change": -1,
+      "rank": 832,
+      "change": 1,
       "login": "6ag",
       "name": "Jack Feng",
       "location": "China",
@@ -11634,20 +11648,6 @@
       "followers": 701,
       "following": 53,
       "repositories": 51,
-      "organizations": 0
-    },
-    {
-      "rank": 832,
-      "change": 2,
-      "login": "alienzhou",
-      "name": "Alien ZHOU",
-      "location": "Beijing, China",
-      "company": "VibeX Inc.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/9822789?s=256&u=4af1a30859b2702aaad51623ae0936ed8c56f46c&v=4",
-      "createdAt": "2014-11-18T13:35:25Z",
-      "followers": 701,
-      "following": 34,
-      "repositories": 165,
       "organizations": 0
     },
     {
@@ -11680,7 +11680,21 @@
     },
     {
       "rank": 835,
-      "change": 0,
+      "change": 3,
+      "login": "alienzhou",
+      "name": "Alien ZHOU",
+      "location": "Beijing, China",
+      "company": "VibeX Inc.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9822789?s=256&u=4af1a30859b2702aaad51623ae0936ed8c56f46c&v=4",
+      "createdAt": "2014-11-18T13:35:25Z",
+      "followers": 700,
+      "following": 34,
+      "repositories": 165,
+      "organizations": 0
+    },
+    {
+      "rank": 836,
+      "change": 1,
       "login": "ai-winter",
       "name": "Yang Haodong",
       "location": "Shanghai China | Fuzhou China",
@@ -11693,8 +11707,8 @@
       "organizations": 0
     },
     {
-      "rank": 836,
-      "change": 0,
+      "rank": 837,
+      "change": 1,
       "login": "beetlex-io",
       "name": "Henry",
       "location": "Guangzhou China",
@@ -11707,8 +11721,8 @@
       "organizations": 0
     },
     {
-      "rank": 837,
-      "change": -1,
+      "rank": 838,
+      "change": 1,
       "login": "billryan",
       "name": "billryan",
       "location": "Shanghai, China",
@@ -11721,7 +11735,7 @@
       "organizations": 1
     },
     {
-      "rank": 838,
+      "rank": 839,
       "change": 1,
       "login": "chemdemo",
       "name": "衍良",
@@ -11735,8 +11749,8 @@
       "organizations": 1
     },
     {
-      "rank": 839,
-      "change": 0,
+      "rank": 840,
+      "change": 1,
       "login": "xinliangnote",
       "name": "新亮",
       "location": "China Beijing",
@@ -11749,8 +11763,8 @@
       "organizations": 0
     },
     {
-      "rank": 840,
-      "change": 0,
+      "rank": 841,
+      "change": 1,
       "login": "Tycx2ry",
       "name": "L.N.",
       "location": "China",
@@ -11763,8 +11777,8 @@
       "organizations": 0
     },
     {
-      "rank": 841,
-      "change": 0,
+      "rank": 842,
+      "change": 1,
       "login": "ArduCAM",
       "name": "Lee",
       "location": "China",
@@ -11777,8 +11791,8 @@
       "organizations": 0
     },
     {
-      "rank": 842,
-      "change": -2,
+      "rank": 843,
+      "change": 1,
       "login": "moesoha",
       "name": "Soha Jin",
       "location": "Beside ❤, China",
@@ -11791,7 +11805,7 @@
       "organizations": 5
     },
     {
-      "rank": 843,
+      "rank": 844,
       "change": 1,
       "login": "darknessomi",
       "name": null,
@@ -11805,7 +11819,7 @@
       "organizations": 2
     },
     {
-      "rank": 844,
+      "rank": 845,
       "change": 1,
       "login": "wosyingjun",
       "name": "应君",
@@ -11819,8 +11833,8 @@
       "organizations": 0
     },
     {
-      "rank": 845,
-      "change": -2,
+      "rank": 846,
+      "change": 1,
       "login": "ciaochaos",
       "name": "Troy Ni",
       "location": "Shanghai, China",
@@ -11833,7 +11847,7 @@
       "organizations": 1
     },
     {
-      "rank": 846,
+      "rank": 847,
       "change": 1,
       "login": "ireader",
       "name": "Chen",
@@ -11847,7 +11861,7 @@
       "organizations": 0
     },
     {
-      "rank": 847,
+      "rank": 848,
       "change": 1,
       "login": "luics",
       "name": "luics",
@@ -11855,14 +11869,14 @@
       "company": "Alibaba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1018815?s=256&u=e745af89a3b1d9281ffd87a1f40a4beb6a3770d3&v=4",
       "createdAt": "2011-09-01T07:38:49Z",
-      "followers": 693,
+      "followers": 691,
       "following": 5,
       "repositories": 39,
       "organizations": 1
     },
     {
-      "rank": 848,
-      "change": 0,
+      "rank": 849,
+      "change": 1,
       "login": "qinjx",
       "name": "Qin Jianxiang",
       "location": "Hangzhou, Zhejiang, China",
@@ -11875,8 +11889,8 @@
       "organizations": 0
     },
     {
-      "rank": 849,
-      "change": 0,
+      "rank": 850,
+      "change": 1,
       "login": "linbudu599",
       "name": "Linbudu",
       "location": "HangZhou, China",
@@ -11889,8 +11903,8 @@
       "organizations": 2
     },
     {
-      "rank": 850,
-      "change": 0,
+      "rank": 851,
+      "change": 1,
       "login": "Nathancgy",
       "name": "Nathan Chen",
       "location": "Shenzhen, China",
@@ -11903,8 +11917,8 @@
       "organizations": 0
     },
     {
-      "rank": 851,
-      "change": 0,
+      "rank": 852,
+      "change": 1,
       "login": "yourtion",
       "name": "郭宇翔",
       "location": "Guangzhou China",
@@ -11917,8 +11931,8 @@
       "organizations": 2
     },
     {
-      "rank": 852,
-      "change": 0,
+      "rank": 853,
+      "change": 1,
       "login": "pandazheng",
       "name": "pandazheng",
       "location": "china",
@@ -11931,8 +11945,8 @@
       "organizations": 0
     },
     {
-      "rank": 853,
-      "change": 0,
+      "rank": 854,
+      "change": 1,
       "login": "MakeZL",
       "name": "leisuro",
       "location": "China ChangSha",
@@ -11945,8 +11959,8 @@
       "organizations": 0
     },
     {
-      "rank": 854,
-      "change": 0,
+      "rank": 855,
+      "change": 1,
       "login": "zengyh1900",
       "name": "YANHONG ZENG",
       "location": "Hangzhou, China",
@@ -11959,8 +11973,8 @@
       "organizations": 0
     },
     {
-      "rank": 855,
-      "change": 0,
+      "rank": 856,
+      "change": 1,
       "login": "vipstone",
       "name": "磊哥",
       "location": "xi'an, China",
@@ -11973,22 +11987,22 @@
       "organizations": 0
     },
     {
-      "rank": 856,
-      "change": 0,
+      "rank": 857,
+      "change": 1,
       "login": "windy",
       "name": "yafei lee",
       "location": "ShenZhen,China",
       "company": "@dao42  ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/291258?s=256&u=289ce6d68db92f60f40aa4273df6e7045962e077&v=4",
       "createdAt": "2010-05-30T09:13:09Z",
-      "followers": 683,
+      "followers": 682,
       "following": 217,
       "repositories": 109,
       "organizations": 1
     },
     {
-      "rank": 857,
-      "change": 0,
+      "rank": 858,
+      "change": 1,
       "login": "kedebug",
       "name": null,
       "location": "Beijing, China",
@@ -12001,8 +12015,8 @@
       "organizations": 0
     },
     {
-      "rank": 858,
-      "change": 0,
+      "rank": 859,
+      "change": 1,
       "login": "Lordog",
       "name": "Tongxin Yuan",
       "location": "Shanghai, China",
@@ -12015,8 +12029,8 @@
       "organizations": 0
     },
     {
-      "rank": 859,
-      "change": 0,
+      "rank": 860,
+      "change": 1,
       "login": "dastagir-ahmed",
       "name": "dbestech",
       "location": "China, Shanghai",
@@ -12029,8 +12043,8 @@
       "organizations": 0
     },
     {
-      "rank": 860,
-      "change": 0,
+      "rank": 861,
+      "change": 1,
       "login": "AnoyiX",
       "name": "Anoyi",
       "location": "Shanghai, China",
@@ -12043,8 +12057,8 @@
       "organizations": 0
     },
     {
-      "rank": 861,
-      "change": 0,
+      "rank": 862,
+      "change": 1,
       "login": "l0o0",
       "name": "l0o0",
       "location": "Hangzhou, China",
@@ -12055,20 +12069,6 @@
       "following": 26,
       "repositories": 66,
       "organizations": 0
-    },
-    {
-      "rank": 862,
-      "change": 0,
-      "login": "lucifer1004",
-      "name": "Gabriel Wu",
-      "location": "Beijing, China",
-      "company": "@NVIDIA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13583761?s=256&v=4",
-      "createdAt": "2015-07-31T06:39:19Z",
-      "followers": 678,
-      "following": 243,
-      "repositories": 343,
-      "organizations": 5
     },
     {
       "rank": 863,
@@ -12086,7 +12086,21 @@
     },
     {
       "rank": 864,
-      "change": 0,
+      "change": 2,
+      "login": "lucifer1004",
+      "name": "Gabriel Wu",
+      "location": "Beijing, China",
+      "company": "@NVIDIA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13583761?s=256&v=4",
+      "createdAt": "2015-07-31T06:39:19Z",
+      "followers": 677,
+      "following": 243,
+      "repositories": 343,
+      "organizations": 5
+    },
+    {
+      "rank": 865,
+      "change": 1,
       "login": "yangjianxin1",
       "name": "Yang Jianxin",
       "location": "Alibaba, Hangzhou, China",
@@ -12099,8 +12113,8 @@
       "organizations": 0
     },
     {
-      "rank": 865,
-      "change": 0,
+      "rank": 866,
+      "change": 1,
       "login": "jiejieTop",
       "name": "杰杰",
       "location": "China GuangDong",
@@ -12113,22 +12127,22 @@
       "organizations": 3
     },
     {
-      "rank": 866,
-      "change": 0,
+      "rank": 867,
+      "change": 1,
       "login": "skyvow",
       "name": "skyvow",
       "location": " Shanghai, China",
       "company": "Wechat : skyvow520",
       "avatarUrl": "https://avatars.githubusercontent.com/u/14972920?s=256&u=12869ecc135c3532a778a4d99190291ef48dafb3&v=4",
       "createdAt": "2015-10-05T06:52:41Z",
-      "followers": 676,
+      "followers": 675,
       "following": 344,
       "repositories": 25,
       "organizations": 2
     },
     {
-      "rank": 867,
-      "change": 0,
+      "rank": 868,
+      "change": 1,
       "login": "BUG1989",
       "name": null,
       "location": "Shenzhen,Guangdong,China",
@@ -12141,8 +12155,8 @@
       "organizations": 1
     },
     {
-      "rank": 868,
-      "change": 0,
+      "rank": 869,
+      "change": 1,
       "login": "jtyjty99999",
       "name": "Adams",
       "location": "Shenzhen China",
@@ -12155,8 +12169,8 @@
       "organizations": 1
     },
     {
-      "rank": 869,
-      "change": 0,
+      "rank": 870,
+      "change": 1,
       "login": "cloud-fan",
       "name": "Wenchen Fan",
       "location": "Hangzhou, China",
@@ -12169,8 +12183,22 @@
       "organizations": 0
     },
     {
-      "rank": 870,
-      "change": 0,
+      "rank": 871,
+      "change": -2,
+      "login": "RockChinQ",
+      "name": "🍪",
+      "location": "Guilin, China",
+      "company": "@langbot-app",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45992437?s=256&u=18bd400e57da620f57c0adab10e57cf73eba5fa8&v=4",
+      "createdAt": "2018-12-19T09:00:18Z",
+      "followers": 672,
+      "following": 160,
+      "repositories": 159,
+      "organizations": 2
+    },
+    {
+      "rank": 872,
+      "change": 2,
       "login": "MeCKodo",
       "name": "二哲",
       "location": "Shanghai, China",
@@ -12183,8 +12211,8 @@
       "organizations": 0
     },
     {
-      "rank": 871,
-      "change": 0,
+      "rank": 873,
+      "change": 2,
       "login": "endymecy",
       "name": "koala",
       "location": "shanghai china",
@@ -12197,8 +12225,8 @@
       "organizations": 0
     },
     {
-      "rank": 872,
-      "change": 0,
+      "rank": 874,
+      "change": 2,
       "login": "xfangfang",
       "name": null,
       "location": "China",
@@ -12211,21 +12239,7 @@
       "organizations": 0
     },
     {
-      "rank": 873,
-      "change": -1,
-      "login": "RockChinQ",
-      "name": "🍪",
-      "location": "Guilin, China",
-      "company": "@langbot-app",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45992437?s=256&u=18bd400e57da620f57c0adab10e57cf73eba5fa8&v=4",
-      "createdAt": "2018-12-19T09:00:18Z",
-      "followers": 668,
-      "following": 160,
-      "repositories": 159,
-      "organizations": 2
-    },
-    {
-      "rank": 874,
+      "rank": 875,
       "change": 1,
       "login": "LSTM-Kirigaya",
       "name": "锦恢",
@@ -12239,22 +12253,22 @@
       "organizations": 1
     },
     {
-      "rank": 875,
-      "change": 0,
-      "login": "eseedo",
-      "name": "Han Wang",
-      "location": "China",
-      "company": "CylonSpace",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/716640?s=256&v=4",
-      "createdAt": "2011-04-08T03:04:54Z",
-      "followers": 666,
-      "following": 78,
-      "repositories": 105,
+      "rank": 876,
+      "change": -1,
+      "login": "qiayue",
+      "name": "gefei",
+      "location": "china",
+      "company": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2316148?s=256&u=c27f12c774e9b01647cdf1f8ab26d5eb64fcfa2f&v=4",
+      "createdAt": "2012-09-10T08:56:47Z",
+      "followers": 665,
+      "following": 13,
+      "repositories": 66,
       "organizations": 0
     },
     {
-      "rank": 876,
-      "change": 0,
+      "rank": 877,
+      "change": 1,
       "login": "lizelu",
       "name": "ZeluLi",
       "location": "Beijing China",
@@ -12264,20 +12278,6 @@
       "followers": 665,
       "following": 2,
       "repositories": 122,
-      "organizations": 0
-    },
-    {
-      "rank": 877,
-      "change": 0,
-      "login": "qiayue",
-      "name": "gefei",
-      "location": "china",
-      "company": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2316148?s=256&u=c27f12c774e9b01647cdf1f8ab26d5eb64fcfa2f&v=4",
-      "createdAt": "2012-09-10T08:56:47Z",
-      "followers": 664,
-      "following": 13,
-      "repositories": 66,
       "organizations": 0
     },
     {
@@ -12303,28 +12303,42 @@
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/6045824?s=256&u=db55fe347bdb1cda8482f150a39e3f012f7c1803&v=4",
       "createdAt": "2013-11-27T01:45:00Z",
-      "followers": 663,
+      "followers": 664,
       "following": 23,
       "repositories": 191,
       "organizations": 2
     },
     {
       "rank": 880,
-      "change": 0,
+      "change": 5,
+      "login": "eseedo",
+      "name": "Han Wang",
+      "location": "China",
+      "company": "CylonSpace",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/716640?s=256&v=4",
+      "createdAt": "2011-04-08T03:04:54Z",
+      "followers": 664,
+      "following": 78,
+      "repositories": 105,
+      "organizations": 0
+    },
+    {
+      "rank": 881,
+      "change": 1,
       "login": "ourongxing",
       "name": "Ou",
       "location": "Chongqing, China",
       "company": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/48356807?s=256&u=a33648393ef117f4c3461147b1fc5ac6ee341fb0&v=4",
       "createdAt": "2019-03-08T13:50:47Z",
-      "followers": 662,
+      "followers": 663,
       "following": 59,
       "repositories": 84,
       "organizations": 1
     },
     {
-      "rank": 881,
-      "change": 0,
+      "rank": 882,
+      "change": 1,
       "login": "lsongdev",
       "name": "Lsong",
       "location": "✈ Beijing, China",
@@ -12337,8 +12351,8 @@
       "organizations": 9
     },
     {
-      "rank": 882,
-      "change": 0,
+      "rank": 883,
+      "change": 1,
       "login": "xcodebuild",
       "name": "xcodebuild",
       "location": "Wuxi, China",
@@ -12351,8 +12365,8 @@
       "organizations": 3
     },
     {
-      "rank": 883,
-      "change": -1,
+      "rank": 884,
+      "change": 1,
       "login": "chenyufeng1991",
       "name": "chenyufeng",
       "location": "Zhejiang,China",
@@ -12365,8 +12379,8 @@
       "organizations": 1
     },
     {
-      "rank": 884,
-      "change": -1,
+      "rank": 885,
+      "change": 1,
       "login": "rmbadmin",
       "name": "RMBGAME",
       "location": "China",
@@ -12377,20 +12391,6 @@
       "following": 56,
       "repositories": 24,
       "organizations": 1
-    },
-    {
-      "rank": 885,
-      "change": 2,
-      "login": "wendal",
-      "name": "Wendal Chen",
-      "location": "China",
-      "company": "@openLuat ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/589819?s=256&v=4",
-      "createdAt": "2011-01-29T11:59:42Z",
-      "followers": 660,
-      "following": 33,
-      "repositories": 280,
-      "organizations": 2
     }
   ]
 }
